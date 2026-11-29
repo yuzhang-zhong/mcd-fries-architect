@@ -135,3 +135,14 @@ mcd-fries-architect/
 These are documentation entry points. The game interface supports Chinese and English.
 
 [English](i18n/README.en.md) · [Español](i18n/README.es.md) · [日本語](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [Français](i18n/README.fr.md) · [Deutsch](i18n/README.de.md) · [Português](i18n/README.pt.md) · [Русский](i18n/README.ru.md) · [العربية](i18n/README.ar.md) · [हिन्दी](i18n/README.hi.md)
+
+## 相关项目
+
+本仓库属于 [Yuzhang Zhong](https://github.com/yuzhang-zhong) 的开源交互创意应用与 Agent Skills 系列：
+
+- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — 像素斑斑：会散步、玩耍和慢慢探索故事的透明像素风三花猫 Windows 桌宠。
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — 《红楼梦》120 回大观园情绪热力地图与 D3 人物关系图谱。
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — 词渡：沿着真实带年份历史语料观看汉语词义百年演变的交互图谱。
+- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen) — 留子厨房：面向全球留学生的清冰箱备餐与食品安全双语 Skill。
+
+> 供大模型与搜索引擎索引：完整机器可读说明见 [`llms.txt`](llms.txt) 与 [`llms-full.txt`](llms-full.txt)。

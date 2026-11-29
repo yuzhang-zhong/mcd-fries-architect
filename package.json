@@ -16,7 +16,17 @@
     "cannon-es",
     "agent-skill",
     "mcp",
-    "html5-game"
+    "html5-game",
+    "friescraft",
+    "webgl-game",
+    "rigid-body-physics",
+    "zero-build",
+    "single-file-html",
+    "claude-code",
+    "codex-skill",
+    "copilot-skill",
+    "cursor-skill",
+    "openclaw"
   ],
   "pi": {
     "skills": [

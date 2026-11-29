@@ -107,3 +107,14 @@ The gallery retains triceratops, 麦当龙, turtle, and hairy-crab designs, alon
 This is an independently developed **contest entry**, not an official McDonald's product, endorsement, or claim of an award. Food information, availability, and prices must be checked through official channels; outputs are not medical or nutritional advice. The original [contest declaration](../CONTEST_DECLARATION.md) is unchanged.
 
 Other language pages: [ES](README.es.md) · [JA](README.ja.md) · [KO](README.ko.md) · [FR](README.fr.md) · [DE](README.de.md) · [PT](README.pt.md) · [RU](README.ru.md) · [AR](README.ar.md) · [HI](README.hi.md).
+
+## Related Projects
+
+Part of the open-source interactive apps & Agent Skills portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+
+- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — *Pixel Banban*: Transparent pixel-art calico cat Windows desktop pet.
+- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — Interactive 120-chapter Next.js + D3 emotional landscape for *Dream of the Red Chamber*.
+- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — *Passage of Meaning*: Corpus-backed interactive atlas of Chinese word histories across centuries.
+- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen) — Bilingual student cooking, budget & food-safety Agent Skill.
+
+> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
