@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/yuzhang-zhong/mcd-fries-architect"
 url: "https://github.com/yuzhang-zhong/mcd-fries-architect"
 license: "MIT"
-abstract: "Single-file zero-build 3D browser physics game (index.html, Three.js + cannon-es) where players stack fast-food French fries, chicken nuggets (McNuggets), and burger patties into 12 sculptures or wind-gust high-tower challenges, bundled with an AI co-play coach Agent Skill and optional MCP guide."
+abstract: "Single-file Three.js and cannon-es browser game with three modes: an editable gallery of 12 presets, Sandbox for stacking fries and nuggets, and a separate fry-tower challenge with wind on harder settings. An optional AI co-play Skill is included."
 keywords:
   - "threejs"
   - "cannon-es"

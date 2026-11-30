@@ -4,7 +4,7 @@
 
 <h1 align="center">薯条建筑师 · FriesCraft</h1>
 
-<p align="center"><strong>一根薯条会倒。三根，也许能搭出第一座塔。</strong><br>把薯条和麦乐鸡搭成塔，看它在重力和阵风下能不能站稳。这是用 Three.js 和 cannon-es 写的 3D 网页小游戏。</p>
+<p align="center"><strong>一根薯条会倒。三根，也许能搭出第一座塔。</strong><br>用薯条和麦乐鸡在自由搭建模式试试重心，再到高塔挑战用薯条搭塔。挑战的高难度档会起风。这是用 Three.js 和 cannon-es 写的 3D 网页小游戏。</p>
 
 <p align="center">
   <a href="#开始搭建"><img src="https://img.shields.io/badge/运行-无需构建-0f766e" alt="无需 npm 安装或构建"></a>
@@ -127,7 +127,7 @@ mcd-fries-architect/
 
 ## English
 
-**FriesCraft** (*薯条建筑师*) is a zero-build, single-file 3D rigid-body physics browser game (`index.html`, built with **Three.js + cannon-es**) where you stack McDonald's-inspired French fries, McNuggets, and burger patties under real gravity, friction, and wind gusts. Explore 12 food-sculpture presets (Triceratops, McDragon, Rocket, Golden Arches, etc.), build freely with center-of-mass stability feedback, or beat the 5-second hold Tower Challenge on desktop or mobile. Includes an optional AI co-play Agent Skill ([`skills/mcd-fries-architect/SKILL.md`](skills/mcd-fries-architect/SKILL.md)) and [McDonald's MCP integration guide](MCP_INTEGRATION.md). See the [full English README](i18n/README.en.md).
+**FriesCraft** (*薯条建筑师*) is a single-file 3D browser game built with **Three.js and cannon-es**. Browse 12 food-sculpture presets or stack fries, nuggets, and patties in Sandbox. The separate Tower Challenge is designed for fries: reach the target and hold it for five seconds, with gusts on the harder settings. The game runs in a WebGL browser and loads its libraries over the network. The [AI co-play Skill](skills/mcd-fries-architect/SKILL.md) and [McDonald's MCP integration](MCP_INTEGRATION.md) are optional. See the [full English README](i18n/README.en.md).
 
 <a id="languages"></a>
 ## 更多语言 / Languages

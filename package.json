@@ -2,7 +2,7 @@
   "name": "mcd-fries-architect",
   "version": "1.0.0",
   "private": true,
-  "description": "Zero-build single-file 3D browser physics game (Three.js + cannon-es) where you stack fast-food french fries and chicken nuggets into tall towers that wobble in the wind, plus an AI co-play coach Skill.",
+  "description": "Single-file Three.js and cannon-es physics game with fries-and-nuggets Sandbox, a separate fry-tower wind challenge, and an optional AI co-play Skill.",
   "repository": "github:yuzhang-zhong/mcd-fries-architect",
   "keywords": [
     "3d-game",

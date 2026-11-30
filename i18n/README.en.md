@@ -92,9 +92,9 @@ WorkBuddy is one example of a compatible client. Nutrition, campaign, and store 
 ## Frequently Asked Questions (FAQ)
 
 <details>
-<summary>Do I need npm, Unity, or a build step to play FriesCraft or use the AI coach Skill?</summary>
+<summary>Do I need npm, Unity, or a build step to play FriesCraft?</summary>
 
-No. **FriesCraft** is an MIT open-source zero-build single-file (`index.html`) **Three.js + cannon-es** 3D rigid-body physics tower-stacking game inspired by **Jenga** and **World of Goo**—playable directly in desktop or mobile browsers. You can also install the companion AI co-play coach Skill (`plugin.json`) across **Claude Code, GitHub Copilot, OpenAI Codex, and Cursor** with optional `mcd-mcp-server` MCP nutrition/store lookup.
+No. Serve `index.html` from a local HTTP server and open it in a WebGL-capable browser that can reach jsDelivr. The companion Skill runs separately in a compatible AI client; you do not need it or MCP to play.
 
 </details>
 
