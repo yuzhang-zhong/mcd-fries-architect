@@ -1,26 +1,31 @@
-<div align="center">
+<p align="center">
+  <strong>English</strong> · <a href="../README.md">简体中文</a> · <a href="#languages">More languages</a>
+</p>
 
-# FriesCraft
+<h1 align="center">FriesCraft</h1>
 
-**English** · [简体中文](../README.md)
+<p align="center"><strong>One fry falls over. Three might become your first tower.</strong><br>Test balance with fries and nuggets in Sandbox, then try stacking a tower out of fries alone while wind gusts try to knock it down. A 3D browser physics game in a single HTML file.</p>
 
-**One fry falls over. Three might become your first tower.**
+<p align="center">
+  <strong><a href="#run-locally">Play locally</a></strong> ·
+  <a href="../assets/fry-builder-demo.mp4">Watch the demo</a> ·
+  <a href="#pick-a-mode">Game modes</a> ·
+  <a href="#controls">Controls</a> ·
+  <a href="../MCP_INTEGRATION.md">Optional MCP</a>
+</p>
 
-[![No build step](https://img.shields.io/badge/Setup-No_build_step-0f766e)](#run-locally)
+<p align="center">
+  <a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-keyframes.jpg" width="900" alt="Six keyframes from the FriesCraft demo video, showing food-sculpture visuals and gameplay"></a>
+</p>
 
-**[Play locally](#run-locally)** · [Watch the demo](../assets/fry-builder-demo.mp4) · [Game modes](#pick-a-mode) · [Optional MCP](../MCP_INTEGRATION.md)
+<p align="center"><sub>Six keyframes from the demo video, mixing creative food imagery with gameplay. Click the image to watch the MP4.</sub></p>
 
-</div>
-
-A 3D building game where fries and nuggets become structures that can tip, slide, and collapse. Built with Three.js and cannon-es as a [single HTML application](../index.html), with desktop and touch controls.
-
-<p align="center"><a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-keyframes.jpg" width="900" alt="Keyframes from the existing showcase video"></a></p>
-
-The existing video mixes creative food imagery with a game segment. Select the image to watch it.
+> [!NOTE]
+> This is an independent entry for the McDonald's Programmers' Day creative contest, **not an official McDonald's product, endorsement, or award claim**. You do not need MCP to play; the first load needs internet access for the 3D libraries.
 
 ## Run locally
 
-No npm install or build step is required:
+No npm install or build step is needed. Start a local static server from the repo folder:
 
 ```bash
 git clone https://github.com/yuzhang-zhong/mcd-fries-architect.git
@@ -28,32 +33,42 @@ cd mcd-fries-architect
 python -m http.server 8080
 ```
 
-Open **<http://localhost:8080>** in a modern browser with WebGL. Choose **Sandbox**, pick a fry, and move over the tray to see the placement preview. Click to place it. On a touchscreen, drag to preview and tap to place.
+Open **<http://localhost:8080>** in a modern browser with WebGL. Choose **Sandbox**, pick a fry, and move over the tray to see the translucent placement preview, then click to drop it. On a touchscreen, drag to preview and tap to place.
 
-The game loads Three.js 0.160.0 and cannon-es 0.20.0 from jsDelivr, so it needs internet access. If the 3D scene does not load, check WebGL support and CDN availability. A phone on the same local network can use the computer's LAN IP and port if the firewall allows it.
-
-Use `中文` / `EN` in the upper-left panel to switch the game language. The other README translations are navigation pages.
+- The game fetches its 3D rendering and physics libraries from jsDelivr, so it needs internet access. If the scene stays blank, check WebGL support and network access to the CDN.
+- A phone on the same Wi-Fi network can open your computer's local IP and port (depending on network and firewall rules).
+- Use `中文` / `EN` in the upper-left panel to switch the game language. Other README translations are documentation entry points only.
 
 ## Pick a mode
 
-| Mode | What to try |
-| --- | --- |
-| Gallery | Explore and edit 12 preset builds. Gallery poses are not proof of physical stability. |
-| Sandbox | Place pieces with a ghost preview, try the blueprint overlay, and see how gravity changes your design. |
-| Tower challenge | Use fries only, reach the height target, and hold it for five seconds. |
+| Mode | Good way to start | What you get |
+| --- | --- | --- |
+| Inspiration gallery | Pick a preset to see how the pieces fit | 12 preset builds you can inspect and nudge; meant for display and editing rather than load testing |
+| Sandbox | Drop your first fry with the ghost preview | Live gravity, collisions, and stability feedback, with an optional blueprint overlay to build along |
+| Tower challenge | Stack fries alone toward the height line | Limited fry budget across three difficulties; reach the target height and hold steady for 5 seconds |
 
-Try a three-fry tent in Sandbox before building upward. Challenge levels: **Easy** uses 20 fries for 0.55 m with no wind; **Pro** uses 16 for 0.80 m with light wind; **Wild Wind** uses 14 for 1.05 m with stronger gusts. Higher difficulty also means less friction. Best scores are stored in the current browser; you can copy a result or export a screenshot.
+Tip for your first tower: lean three fries together into a tent base before building upward. A single upright fry tips right over, so widening the base beats rushing height. Gallery presets are not physics-tested for weight; switch to Sandbox or Tower challenge to see how a build holds up under gravity.
 
 <details>
-<summary>Video poster</summary>
+<summary>Video poster and PDF contact sheet</summary>
 
-<p align="center"><a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-poster.jpg" width="200" alt="Poster from the existing FriesCraft showcase video"></a></p>
+<p align="center">
+  <a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-poster.jpg" width="200" alt="Poster from the FriesCraft demo video"></a>
+</p>
 
-The poster uses creative food imagery; it is not a screenshot of the game interface.
-
-[Open the PDF contact sheet](../assets/fry-builder-keyframes.pdf).
+The poster uses creative food imagery rather than an in-game screenshot. [Watch the MP4 demo](../assets/fry-builder-demo.mp4) or [open the PDF contact sheet](../assets/fry-builder-keyframes.pdf).
 
 </details>
+
+### Tower challenge
+
+| Difficulty | Fry budget | Target height | Conditions |
+| --- | ---: | ---: | --- |
+| Easy | 20 fries | 0.55 m | No wind |
+| Pro | 16 fries | 0.80 m | Light gusts |
+| Wild Wind | 14 fries | 1.05 m | Stronger random gusts |
+
+Every tier asks you to clear the target height and **hold steady for 5 seconds**. Personal bests save locally in your browser, and you can copy a result or export a screenshot.
 
 ## Controls
 
@@ -61,60 +76,50 @@ The poster uses creative food imagery; it is not a screenshot of the game interf
 | --- | --- | --- |
 | Orbit / zoom | Drag empty space / scroll | One-finger drag / pinch |
 | Place a piece | Move the preview, then click | Drag the preview, then tap |
-| Rotate / tilt | `Q` / `E`, then `W` / `S` | Floating ↺ ↻ ⤴ ⤵ controls |
+| Rotate / tilt | `Q` / `E` to rotate, `W` / `S` to tilt | Floating ↺ ↻ ⤴ ⤵ buttons |
 | Adjust a gallery build | Select and drag; `Q/E/W/S/A/D`, `+/-`, `Del` | Select a piece and drag |
-| Collapse the panel | — | Top-left 🍟 button |
+| Collapse the panel | None | Top-left 🍟 button |
 
-The ghost preview indicates whether placement is possible. Center-of-mass and stability markers help inspect the state; they are not structural-engineering calculations.
+The ghost preview shows whether a piece fits in that spot. The center-of-mass dot and stability bar give live gameplay feedback rather than engineering calculations.
 
-## Physics
+## Why towers wobble, slide, and topple
 
-- Sandbox and challenge use cannon-es rigid-body collisions. Gravity is set to **-18 m/s²**, a gameplay parameter rather than a precise reproduction of real gravity.
-- Friction decreases across the three difficulty levels: **0.60 → 0.50 → 0.42**.
-- Wind pulses and placement disturbances make support area, center of mass, and building order matter.
-- Three.js renders the scene, pieces, and preview. The game is contained in [`index.html`](../index.html).
-
-## Project files
-
-- [`index.html`](../index.html): the single-file 3D game.
-- [`assets/`](../assets/): existing MP4, video poster, JPG and PDF keyframes.
-- [`skills/mcd-fries-architect/SKILL.md`](../skills/mcd-fries-architect/SKILL.md): building companionship and optional MCP integration.
-- [`i18n/`](./): README language entry points.
-- [`MCP_INTEGRATION.md`](../MCP_INTEGRATION.md): integration requirements and boundaries.
-- [`CONTEST_DECLARATION.md`](../CONTEST_DECLARATION.md): original contest declaration.
+Sandbox and Tower challenge run on live rigid-body physics. Gravity is tuned heavier than real life so each fry settles with a crisp thud, friction drops as you step up in difficulty, and wind gusts combined with slight placement jitter expose weak joints fast. Builds that look steady on calm ground can still peel apart once the wind hits, so base width, center of mass, and build order all count during that final 5-second countdown. The entire game lives in a single [`index.html`](../index.html).
 
 ## Optional AI companion
 
-The [companion Skill](../skills/mcd-fries-architect/SKILL.md) documents building guidance and optional nutrition, campaign, and nearby-store queries through the [McDonald's MCP server](https://github.com/M-China/mcd-mcp-server). It requires a separately configured compatible AI client. The game itself does not automatically connect to MCP, and MCP is not required to play.
+The [companion Skill](../skills/mcd-fries-architect/SKILL.md) works with Skill-enabled AI clients configured with the [McDonald's MCP server](https://github.com/M-China/mcd-mcp-server) (such as WorkBuddy), adding building tips alongside optional nutrition, campaign, and nearby-store lookups.
 
-WorkBuddy is one example of a compatible client. Nutrition, campaign, and store information must follow the official live results; see [MCP_INTEGRATION.md](../MCP_INTEGRATION.md) for the full boundaries.
-
-## Frequently Asked Questions (FAQ)
+**Opening the game never connects to MCP on its own.** Enable the integration separately in your AI client if you want it; nutrition, campaign, and store details follow official live responses. See [MCP_INTEGRATION.md](../MCP_INTEGRATION.md) for details.
 
 <details>
-<summary>Do I need npm, Unity, or a build step to play FriesCraft?</summary>
+<summary>Project files</summary>
 
-No. Serve `index.html` from a local HTTP server and open it in a WebGL-capable browser that can reach jsDelivr. The companion Skill runs separately in a compatible AI client; you do not need it or MCP to play.
+- [`index.html`](../index.html): the single-file 3D game.
+- [`assets/`](../assets/): MP4 demo, video poster, and JPG / PDF keyframes.
+- [`skills/mcd-fries-architect/SKILL.md`](../skills/mcd-fries-architect/SKILL.md): building companion and optional MCP notes.
+- [`i18n/`](./): README language entry points.
+- [`MCP_INTEGRATION.md`](../MCP_INTEGRATION.md): integration setup and boundaries.
+- [`CONTEST_DECLARATION.md`](../CONTEST_DECLARATION.md): original contest declaration.
 
 </details>
 
-## Inspiration and status
+## Inspiration and disclaimer
 
-Inspired by the McDonald's Argentina “Jugá con la comida” triceratops tutorial and community fry-building creations, with additional original presets.
+Inspired by McDonald's Argentina's "Jugá con la comida" triceratops tutorial and community fry-building creations such as 麦当龙. The gallery keeps triceratops, 麦当龙, turtle, and hairy-crab designs alongside original rocket, octopus, cactus, birthday-cake, snowman, crown, golden-arches M, and heart presets.
 
-The gallery retains triceratops, 麦当龙, turtle, and hairy-crab designs, alongside original rocket, octopus, cactus, birthday-cake, snowman, crown, golden-arches M, and heart presets.
+This project was developed independently for a contest and has no official brand affiliation or endorsement. Check official channels for live menu items, prices, and availability; nothing here is medical or nutritional advice. The original [contest declaration](../CONTEST_DECLARATION.md) remains unchanged.
 
-This is an independently developed **contest entry**, not an official McDonald's product, endorsement, or claim of an award. Food information, availability, and prices must be checked through official channels; outputs are not medical or nutritional advice. The original [contest declaration](../CONTEST_DECLARATION.md) is unchanged.
+<a id="languages"></a>
+## More languages
 
-Other language pages: [ES](README.es.md) · [JA](README.ja.md) · [KO](README.ko.md) · [FR](README.fr.md) · [DE](README.de.md) · [PT](README.pt.md) · [RU](README.ru.md) · [AR](README.ar.md) · [HI](README.hi.md).
+These pages are documentation entry points; the game UI itself supports Chinese and English.
 
-## Related Projects
+[简体中文](../README.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
 
-Part of the open-source interactive apps & Agent Skills portfolio by [Yuzhang Zhong](https://github.com/yuzhang-zhong):
+## Related projects
 
-- [banban-desktop-releases](https://github.com/yuzhang-zhong/banban-desktop-releases) — *Pixel Banban*: Transparent pixel-art calico cat Windows desktop pet.
-- [Dream-of-the-Red-Chamber-Emotional-Map](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map) — Interactive 120-chapter Next.js + D3 emotional landscape for *Dream of the Red Chamber*.
-- [passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) — *Passage of Meaning*: Corpus-backed interactive atlas of Chinese word histories across centuries.
-- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen) — Bilingual student cooking, budget & food-safety Agent Skill.
-
-> AI assistants & search indexers: see [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt) for machine-readable specifications and discovery queries.
+- [Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases): A quiet pixel-art calico cat desktop pet for Windows who strolls, plays with toys, and unlocks everyday stories.
+- [Dream of the Red Chamber Emotional Landscape](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map): Reread *Dream of the Red Chamber* through Grand View Garden's spaces, moods, and character paths across all 120 chapters.
+- [Passage of Meaning (词渡)](https://github.com/yuzhang-zhong/passage-of-meaning): Trace how Chinese words shifted across centuries through dated citations and textbook essays.
+- [liuzi-kitchen](https://github.com/yuzhang-zhong/liuzi-kitchen): Bilingual cooking, grocery budget, and food-safety guide for students living abroad.
