@@ -1,6 +1,6 @@
 ---
 name: mcd-fries-architect
-description: "FriesCraft (薯条建筑师) — AI co-play coach Skill for the funny zero-build 3D browser physics game (open one HTML file, Three.js + cannon-es) where you stack fast-food McDonald's French fries and chicken nuggets (McNuggets) into tall towers and food sculptures that wobble and collapse in the wind, with optional MCP server integration for nutrition and store lookup. 打开网页就能玩的快餐麦当劳薯条与鸡块/麦乐鸡3D物理搭塔小游戏陪玩教练：风一吹重心不稳倒塌时教物理防倒技巧、12种造型配方与热量营养查询。"
+description: "FriesCraft (薯条建筑师): optional AI co-play & McDonald's MCP skill for the zero-build single-file Three.js + cannon-es 3D rigid-body physics French-fry stacking browser game (index.html). Helps players stack fries and nuggets in Sandbox (plus burger patties with ghost previews), explore 12 food-sculpture presets (Triceratops, McDragon, Golden Arches), master Tower Challenge center-of-mass balance under Gale Wind gusts to hold the 5-second stability timer, and query live nutrition, campaigns, or nearby stores when MCP is enabled. 单文件Three.js麦当劳薯条3D刚体物理抗妖风搭高塔游戏陪玩教练：教三脚架底座与重心调平防倒技巧、自由沙盒叠薯条鸡块肉饼、12款食物雕塑配方、妖风关五秒不倒通关与可选麦当劳MCP热量门店查询。"
 license: MIT
 ---
 
