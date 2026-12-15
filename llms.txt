@@ -1,0 +1,17 @@
+# FriesCraft
+
+> FriesCraft is a single-file 3D stacking game for WebGL browsers. Three.js draws the food and cannon-es simulates each piece. In Tower Challenge you must clear the target height and hold it for five seconds.
+> 薯条建筑师是单文件 3D 网页搭建游戏。Three.js 绘制食物，cannon-es 模拟碰撞和重力。高塔挑战要求用薯条堆到目标线，再连续站稳五秒。
+
+## Guides
+
+- [Can a tower of fries stay upright for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/en/)
+- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+- [GitHub README](https://github.com/yuzhang-zhong/mcd-fries-architect#readme)
+
+## Sources
+
+- [Inspect the game physics and controls](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/index.html)
+- [See what the optional integration adds](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/MCP_INTEGRATION.md)
+
+The first load fetches the 3D libraries online. This independent contest entry has no official McDonald’s endorsement.
