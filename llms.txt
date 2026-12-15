@@ -23,3 +23,8 @@ The first load fetches the 3D libraries online. This independent contest entry h
 - [Which library handles a collision?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
 - [Will the single HTML file run offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
 - [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)
+
+## Interactive example
+
+- [Can it stand for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/#exhibit) See the original FriesCraft demo, then inspect the six keyframes. Look for the moment when the tower starts leaning away from its base.
+- [Source for the example](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-demo.mp4)
