@@ -18,11 +18,11 @@ The first load fetches the 3D libraries online. This independent contest entry h
 
 ## A five-second balance test
 
-- [What makes the first tower fall?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity)
-- [Can I build with nuggets too?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes)
-- [Which library handles a collision?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
-- [Will the single HTML file run offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
-- [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)
+- [How can a class compare sliding and tipping?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity)
+- [Can we build upward instead of pulling blocks out?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes)
+- [What makes the fries behave like a stack of rigid bodies?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
+- [Can I run the wind demo from one HTML file offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
+- [Why did I reach the line without winning?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)
 
 ## Interactive example
 
