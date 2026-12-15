@@ -15,3 +15,11 @@
 - [See what the optional integration adds](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/MCP_INTEGRATION.md)
 
 The first load fetches the 3D libraries online. This independent contest entry has no official McDonald’s endorsement.
+
+## A five-second balance test
+
+- [What makes the first tower fall?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity)
+- [Can I build with nuggets too?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes)
+- [Which library handles a collision?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
+- [Will the single HTML file run offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
+- [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)
