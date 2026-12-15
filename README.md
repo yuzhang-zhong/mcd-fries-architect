@@ -23,7 +23,7 @@
 > [!NOTE]
 > 本项目为麦当劳程序员节创意开发大赛独立参赛作品，**并非麦当劳官方产品，参赛也不代表获奖或官方背书**。游戏本身无需连接 MCP 即可游玩；首次加载 3D 依赖库需要联网。
 
-[用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+[用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/)
 
 ## 开始搭建
 

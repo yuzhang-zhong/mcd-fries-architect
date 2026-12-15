@@ -35,8 +35,8 @@ The first load fetches the 3D libraries online. This independent contest entry h
 
 - [Inspect the game physics and controls](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/index.html)
 - [See what the optional integration adds](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/MCP_INTEGRATION.md)
-- [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/en/)
-- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+- [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/)
 
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
