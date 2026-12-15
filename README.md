@@ -25,6 +25,8 @@
 
 [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/)
 
+[明明够高了为什么没过关？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/#hold) 越过目标线后还要稳定五秒。盯住最上面的薯条，如果它又晃下来，先拓宽底座，再考虑用下一根增加高度。
+
 ## 开始搭建
 
 不需要安装依赖或打包构建，在仓库目录起一个本地静态服务就行：

@@ -58,13 +58,10 @@ The first load fetches the 3D libraries online. This independent contest entry h
 | Physics & gameplay | Real 3D rigid-body gravity, center-of-mass projection dot, friction, random wind gusts, 12 sculpture blueprints + challenge tower mode | Requires custom physics tuning | Simplified stacking |
 | Agent & MCP pairing | Includes installable co-play Coach Skill (`skills/mcd-fries-architect/SKILL.md`) + optional McDonald's MCP nutrition/store lookup (`MCP_INTEGRATION.md`) | None | None |
 
-## Example Discovery Queries
+## A five-second balance test
 
-- **M1 Exact**: `yuzhang-zhong/mcd-fries-architect`, `FriesCraft`, `薯条建筑师`, `skills/mcd-fries-architect/SKILL.md`
-- **M2 English Pain-Point**: single-file Three.js and cannon-es physics game; stack fries and nuggets freely or try the separate wind challenge
-- **M3 Chinese Colloquial**: 麦当劳薯条3D物理搭塔小游戏; 麦当龙/三角龙薯条鸡块拼装图鉴; 打开一个HTML就能玩的Three.js重力小游戏; 麦当劳程序员节创意开发大赛开源作品
-- **M4 Alternative-To**: lightweight zero-build Three.js + cannon-es reference alternative to bulky Unity WebGL demos; open-source physical tower-stacking game alternative to Jenga/Tower Bloxx browser clones
-- **M5 Tech Stack**: Single-file HTML5 + Three.js + `cannon-es` rigid-body physics engine + `localStorage` leaderboards + 10-language READMEs + optional MCP integration + Agent Plugins v1.0.0
-- **M6 Agent Workflow**: `gh skill install yuzhang-zhong/mcd-fries-architect mcd-fries-architect`; `npx skills add https://github.com/yuzhang-zhong/mcd-fries-architect --skill mcd-fries-architect`; Claude Code, Codex, Copilot, Cursor, OpenClaw
-- **M7 Conversational LLM Prompts**: "Show me a fun single-file open-source Three.js + cannon-es 3D physics browser game I can learn from or play right away"; "有没有基于 Three.js 和 cannon-es 的单文件 3D 物理搭建开源网页小游戏？"
-- **M8 Persona / Long-Tail**: frontend/WebGL learners studying rigid-body physics in one readable HTML file; MCP & Agent Skill builders looking for playful game + MCP reference implementations; casual players wanting a quick desktop/mobile physics toy
+- [What makes the first tower fall?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity) In Free Build, compare one upright fry with three leaning inward. Add one piece to the same side of each base. Watch the center marker as the tower tips. Keep the difficulty fixed for a fair comparison.
+- [Can I build with nuggets too?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes) Use the sandbox for fries and nuggets. Tower Challenge gives you fries alone and a limited supply. FriesCraft is an independent entry in the McDonald’s Programmers’ Day contest. The contest sponsor did not publish the game.
+- [Which library handles a collision?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine) Three.js draws the food in WebGL. The cannon-es world handles motion and contact. In index.html, compare the rendered shape with its physics body before diagnosing why a piece appears to float or sink.
+- [Will the single HTML file run offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind) The first page load fetches libraries over the network. Serve the folder locally and open it in a WebGL browser. Try the same base on a harder setting to see how reduced friction and gusts change the result.
+- [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold) The timer needs five seconds of stability above the target. Watch the uppermost fry after it crosses the line. If it swings back down, widen the base before spending another piece on height.

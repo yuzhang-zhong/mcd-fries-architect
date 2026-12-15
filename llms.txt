@@ -41,3 +41,11 @@ The first load fetches the 3D libraries online. This independent contest entry h
 ## Full Technical Dossier & Related Projects
 - [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
 - Author Portfolio: https://github.com/yuzhang-zhong
+
+## A five-second balance test
+
+- [What makes the first tower fall?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity)
+- [Can I build with nuggets too?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes)
+- [Which library handles a collision?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
+- [Will the single HTML file run offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
+- [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)

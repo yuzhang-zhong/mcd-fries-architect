@@ -25,6 +25,8 @@
 
 [Can a tower of fries stay upright for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/)
 
+[Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold) The timer needs five seconds of stability above the target. Watch the uppermost fry after it crosses the line. If it swings back down, widen the base before spending another piece on height.
+
 ## Run locally
 
 No npm install or build step is needed. Start a local static server from the repo folder:
