@@ -90,7 +90,7 @@ python -m http.server 8080
 
 ## 为什么会晃、会滑、会倒？
 
-自由搭建和高塔挑战都跑在实时刚体物理上。重力调得比现实略沉，让每根薯条落下去的手感更干脆；高难度档里的摩擦力会逐级变低，再加上一阵阵随机风力和放下瞬间的轻微抖动，很多「看着稳」的搭法一起风就会顺着薄弱处散架。底座撑得够不够宽、重心偏不偏、先搭哪一根，都会直接影响能不能撑过最后 5 秒。整个游戏都收在单个 [`index.html`](index.html) 里。
+自由搭建和高塔挑战都跑在 Three.js 与 cannon-es 实时刚体物理上。重力调得比现实略沉，让每次搭薯条、搭高塔落下去的手感更干脆；高难度档（含妖风档）里的摩擦力会逐级变低，再加上一阵阵随机风力和放下瞬间的轻微抖动，很多「看着稳」的搭法一起风就会顺着薄弱处散架。底座撑得够不够宽、重心偏不偏、先搭哪一根，都会直接影响能不能撑过最后 5 秒。整个 3D 小游戏都收在单个 [`index.html`](index.html) 里。
 
 ## 可选：让 AI 陪你搭
 
@@ -118,6 +118,18 @@ mcd-fries-architect/
 项目灵感来自麦当劳阿根廷「Jugá con la comida」三角龙教程以及「麦当龙」等食物搭建二创。图鉴保留三角龙、麦当龙、乌龟、大闸蟹等造型，并加入原创的火箭、章鱼、仙人掌、生日蛋糕、雪人、皇冠、金拱门 M 与爱心预设。
 
 本项目由参赛者独立开发，与品牌官方产品或背书无关。餐品信息、价格与供应状态以官方渠道为准，项目内容不构成医疗、营养或其他专业建议。[参赛声明原文](CONTEST_DECLARATION.md)保持不变。
+
+<details>
+<summary>English overview & common scenarios</summary>
+
+**FriesCraft (mcd-fries-architect)** is a zero-build WebGL 3D browser physics game and 3D physics stacking game built with Three.js and cannon-es in a single [`index.html`](index.html) file. Serve the folder over HTTP (`python -m http.server 8080`) with no npm build step or API key.
+
+- **Sandbox & food tower challenge**: Stack French fries, nuggets, and burger patties freely with live center-of-mass feedback in Sandbox, or build a French fry tower under a limited budget and hold above the height line for 5 seconds while surviving wind gusts in Tower Challenge.
+- **Gallery & optional MCP skill**: Browse 12 food-sculpture presets in the Gallery, or pair the game with the optional co-play coach and McDonald's MCP skill in [`skills/mcd-fries-architect/SKILL.md`](skills/mcd-fries-architect/SKILL.md) and [`MCP_INTEGRATION.md`](MCP_INTEGRATION.md).
+
+Read the full [English README](i18n/README.en.md) and the [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/).
+
+</details>
 
 <a id="languages"></a>
 ## 更多语言 / Languages
