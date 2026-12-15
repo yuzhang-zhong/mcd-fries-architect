@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-keyframes.jpg" width="900" alt="FriesCraft 现有展示视频的六帧图集，包含创意食物视觉与游戏画面"></a>
+  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-keyframes.jpg" width="512" alt="FriesCraft 现有展示视频的六帧图集，包含创意食物视觉与游戏画面"></a>
 </p>
 
 <p align="center"><sub>展示视频六帧图集，包含创意食物视觉与实机画面，点击播放 MP4 演示。</sub></p>
@@ -57,7 +57,7 @@ python -m http.server 8080
 <summary>视频封面与 PDF 图集</summary>
 
 <p align="center">
-  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-poster.jpg" width="200" alt="FriesCraft 已有展示视频的食物造型海报，点击查看视频"></a>
+  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-poster.jpg" width="163" alt="FriesCraft 已有展示视频的食物造型海报，点击查看视频"></a>
 </p>
 
 展示视频封面包含创意食物视觉，并非游戏内界面截图。[打开 MP4 演示](assets/fry-builder-demo.mp4)。

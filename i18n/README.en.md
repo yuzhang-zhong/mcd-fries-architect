@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-keyframes.jpg" width="900" alt="Six keyframes from the FriesCraft demo video, showing food-sculpture visuals and gameplay"></a>
+  <a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-keyframes.jpg" width="512" alt="Six keyframes from the FriesCraft demo video, showing food-sculpture visuals and gameplay"></a>
 </p>
 
 <p align="center"><sub>Six keyframes from the demo video, mixing creative food imagery with gameplay. Click the image to watch the MP4.</sub></p>
@@ -57,7 +57,7 @@ Tip for your first tower: lean three fries together into a tent base before buil
 <summary>Video poster and PDF contact sheet</summary>
 
 <p align="center">
-  <a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-poster.jpg" width="200" alt="Poster from the FriesCraft demo video"></a>
+  <a href="../assets/fry-builder-demo.mp4"><img src="../assets/fry-builder-poster.jpg" width="163" alt="Poster from the FriesCraft demo video"></a>
 </p>
 
 The poster uses creative food imagery rather than an in-game screenshot. [Watch the MP4 demo](../assets/fry-builder-demo.mp4) or [open the PDF contact sheet](../assets/fry-builder-keyframes.pdf).
