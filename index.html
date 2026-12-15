@@ -202,18 +202,196 @@ header{padding-block:clamp(24px,2.8vw,42px)}
 @media(max-width:375px){.bar .action{padding:9px 13px;max-width:57%}.bar .go{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.bar .action:hover{transform:none}}
 @media print{.showgrid{display:block;padding:16px 0}.menu5,.media5 video,.expand5{display:none}.media5{height:auto}.media5 img{max-height:270px}}
+:root{--edge:clamp(24px,5.2vw,105px)}
+body{background:var(--night);text-rendering:optimizeLegibility}
+header{padding:clamp(22px,2.4vw,41px) var(--edge);z-index:4}
+header .brand{gap:.62em;font-size:clamp(17px,1.45vw,25px);font-weight:730;letter-spacing:-.045em}
+header .brand svg{width:1.58em;height:1.58em;min-width:1.58em;overflow:visible;color:var(--foil)}
+header nav{gap:clamp(22px,2.7vw,54px);font-size:14px}
+header nav a{position:relative}
+header .go{border-bottom:1px solid #ffffff6b;padding-bottom:3px}
+header .go:after{font-size:17px}
+header nav a:first-child,header .brand{transition:opacity .25s}
+header nav a:hover,header .brand:hover{opacity:.8;text-decoration:none}
+header:after{content:"";position:absolute;bottom:0;left:var(--edge);right:var(--edge);height:1px;background:currentColor;opacity:.19}
+.cover{min-height:clamp(665px,98svh,1180px);padding:clamp(125px,16vh,182px) var(--edge) clamp(135px,18vh,203px);isolation:isolate}
+.cover .hero{position:relative;z-index:1;padding:0;pointer-events:none}
+.cover .hero h1,.cover .hero p{pointer-events:auto}
+.hero .deck{font-size:clamp(17px,1.32vw,23px);max-width:min(38vw,47ch);line-height:1.58;color:#eeeae4;margin-top:26px;text-wrap:pretty}
+.cover .bar{left:var(--edge);right:var(--edge);bottom:clamp(33px,5.3vh,72px);z-index:3;justify-content:flex-start;gap:clamp(18px,2.2vw,43px)}
+.bar .action{padding:0;gap:15px;min-height:55px;color:inherit;background:none;position:relative;letter-spacing:-.013em;font-size:16px;white-space:nowrap}
+.bar .action:after{content:none!important}
+.bar .action:before{content:"↘";width:52px;height:52px;font:26px/1 Arial;border:0;background:var(--foil);color:var(--paperInk,#111);display:grid;place-items:center;border-radius:50%;transition:background-color .3s,transform .35s}
+.bar .action:hover{background:none;color:inherit;transform:none}
+.bar .action:hover:before{transform:rotate(45deg);background:#fff}
+.bar .go{font-weight:550;line-height:1.4;font-size:14px;padding-block:6px;border-bottom:1px solid #ffffff55}
+.bar .go:after{font-size:17px}
+.salon .cover .bar,.salon header,.salon .hero .deck,.salon .hero h1{color:var(--salon-ink)}
+.salon .cover{background:var(--stock);--paperInk:var(--stock);--foil:var(--salon-ink);padding-top:155px;padding-bottom:148px}
+.salon header{--foil:var(--salon-ink)}.salon header .go,.salon .bar .go{border-color:color-mix(in srgb,currentColor 42%,transparent)}
+.salon .cover .still{inset:clamp(118px,15.6vh,165px) var(--edge) clamp(49px,6.8vh,102px) auto;width:45%;height:auto;max-height:none;aspect-ratio:auto;position:absolute;object-position:var(--framing) center;height:calc(100% - clamp(118px,15.6vh,165px) - clamp(49px,6.8vh,102px));z-index:0;box-shadow:0 18px 40px -27px #1c15114d}
+.salon .cover:after{display:none}
+.salon .cover .hero{width:48%}
+.salon .hero h1{font-size:clamp(74px,8.35vw,175px);line-height:.95;letter-spacing:-.034em}
+.salon .hero .deck{max-width:min(88%,39ch);opacity:.89}
+.salon .bar .action:hover:before{background:var(--salon-ink)}
+.salon .showroom{border-top:1px solid #36393022}
+.salon .cover .bar{right:52%}
+.arch6 .cover .still{width:41%;right:7.3%;border-radius:50% 50% 0 0/47% 47% 0 0;clip-path:inset(0 0 0 0 round 50% 50% 0 0/47% 47% 0 0)}
+.arch6 .cover:before{content:"";position:absolute;z-index:1;inset:calc(clamp(118px,15.6vh,165px) + 11px) calc(7.3% + 11px) calc(clamp(49px,6.8vh,102px) + 11px) auto;width:calc(41% - 24px);border:1px solid #f7e1bb77;pointer-events:none;border-radius:50% 50% 0 0/47% 47% 0 0}
+.salon .signature{color:var(--salon-ink);letter-spacing:.03em;margin-bottom:32px;line-height:1.35;font-size:15px;display:flex;gap:13px;align-items:center}
+.salon .signature:before{content:"";width:34px;height:1px;background:currentColor}
+.salon .showgrid .menu5 button{font-size:16px}
+.salon .cover .bar .go{max-width:39%}
+.city .paper5{box-shadow:none;background:radial-gradient(circle at 75% 50%,#733838,#561d24)}
+.city .paper5 .rule5{border-radius:0}
+.city .paper5 .rule5 i{background:#d8af75}
+.city .visual .paper5 output{font-size:clamp(43px,4.8vw,86px);font-weight:400}
+.cinema6 .cover .hero h1{font-size:clamp(88px,min(10.2vw,18vh),203px);letter-spacing:-.028em}
+.cinema6 .cover:after{background:linear-gradient(90deg,rgba(4,5,6,.67),rgba(4,5,6,.31) 38%,transparent 67%),linear-gradient(180deg,#05080ba8,transparent 25%,transparent 59%,#040608e0)}
+.cinema6 .bar .action:before{content:"";background-color:var(--foil);background-image:url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 3.7 21 12 6 20.3Z' fill='%23121212'/%3E%3C/svg%3E");background-position:center;background-repeat:no-repeat}
+.cinema6 .bar .action:hover:before{transform:scale(1.08);background-color:white}
+.cinema6 .menu5 button{font-size:14px;letter-spacing:0}
+button.aux6,.scope6 button,.booth button,.inspect6{appearance:none;font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:pointer}
+button.aux6{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:18px;font-weight:650;text-align:left;font-size:15px;line-height:1.35}
+.aux6 small,.filmnote{display:block;font-size:12px;color:#e5e3db;opacity:.85;font-weight:500;margin-top:4px;letter-spacing:.015em}
+.duet6{width:94px;height:62px;display:flex;align-items:center;justify-content:center;gap:3px;position:relative;perspective:490px}
+.duet6 img{height:100%;width:45%;object-fit:cover;object-position:center 44%;border:1px solid #fff5;transition:transform .26s}
+.aux6:hover .duet6 img:first-child{transform:translateX(-2px) rotate(-6deg)}
+.aux6:hover .duet6 img:last-child{transform:translateX(2px) rotate(6deg)}
+.bar .aux6 .orb6,.inspect6 .orb6{width:72px;height:62px;display:grid;position:relative;place-items:center}
+.orb6 img{width:100%;height:100%;max-height:64px;object-fit:contain;filter:drop-shadow(0 6px 4px #0006);transition:transform .4s}
+.orb6:after{content:"";position:absolute;inset:53% -7% 0;border:1px solid currentColor;border-radius:50%;opacity:.5;transform:scaleY(.6);z-index:-1}
+.aux6:hover .orb6 img,.inspect6:hover .orb6 img{transform:translateY(-5px) rotate(-8deg)}
+.studio6 .cover{background:var(--plate)}
+.studio6 .cover .hero{width:44%}
+.studio6 .cover .still{width:65%;left:auto;right:0;object-position:var(--framing) center;mask-image:linear-gradient(90deg,transparent,black 37%)}
+.studio6 .cover:after{background:linear-gradient(180deg,#060b1494,transparent 25%,transparent 61%,#050709b5)}
+.studio6 .cover .hero h1{font-size:clamp(73px,min(8.65vw,16.1vh),188px);line-height:.95}
+.studio6 .hero .signature,.cinema6 .signature{font-size:13px;letter-spacing:.045em;color:var(--foil);display:flex;align-items:center;gap:10px;margin-bottom:23px;font-weight:620}
+.studio6 .signature:before{content:"";width:16px;border-bottom:1px solid var(--foil)}
+.cinema6 .signature{color:#f5f2ec;letter-spacing:.015em;font-size:14px}
+.cinema6 .signature:before{width:27px;height:16px;border:1px solid var(--foil);box-shadow:inset 0 0 0 3px transparent;content:"";background:linear-gradient(var(--foil),var(--foil))center / 68% 56% no-repeat}
+.studio6 .hero .deck{width:min(100%,455px)}
+.studio6 .paper5{box-shadow:none;padding:clamp(24px,3.6vw,65px)}
+.showgrid .menu5 button:focus-visible,.scope6 button:focus-visible{outline-offset:5px}
+#project{position:relative;isolation:isolate}
+#project .model{position:relative}
+#project .inspect6{font-size:14px;text-decoration:underline;text-underline-offset:4px;display:flex;align-items:center;justify-content:center;margin:8px auto 0;padding:6px 10px;color:#f7f6ef}
+.scope6{background:radial-gradient(ellipse at 50% 45%,var(--plate) 0,#0d1011 82%);width:100%;max-width:100%;height:100dvh;max-height:100dvh;border:0;padding:0;color:#f8f6f0;overflow:auto}
+.scope6::backdrop{background:#080a0a}
+html:has(dialog[open]){overflow:hidden}
+.scope6[open]{display:flex;align-items:center;justify-content:center}
+.scope6 .exit6{position:absolute;right:var(--edge);top:24px;z-index:3;padding:9px 0;display:flex;align-items:center;gap:12px;font-size:15px;background:#0003}
+.scope6 .exit6 span{font:300 32px/.8 Manrope,sans-serif}
+.scope6 .model{width:min(90vw,86svh);max-width:none;position:relative;isolation:isolate;margin:60px 0 50px}
+.scope6 .stage{width:100%;max-width:none}
+.scope6 .model figcaption{color:#f9f6e9}
+.scope6 .model .inspect6{display:none}
+.scope6 .model .stage:before{opacity:.45}
+.scope6 .model .stage canvas,.scope6 .model .stage img{filter:drop-shadow(0 38px 40px #0009)}
+.booth{background:#0d0e10}
+.booth .mix6{width:min(90vw,78svh);padding-block:56px 26px;margin:auto}
+.mix6 h2{font:500 clamp(32px,5vh,54px)/1.12 Film,serif;letter-spacing:-.017em;text-align:center;margin:10px 0 20px}
+.mix6 .reels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.mix6 figure{display:flex;flex-direction:column;align-items:center}
+.mix6 video{display:block;width:100%;max-height:58svh;aspect-ratio:9/16;background:#151515;object-fit:contain}
+.mix6 figcaption{margin-top:8px;color:#e1e0da}
+.mix6 .transport{display:flex;gap:20px;align-items:center;margin-top:15px;line-height:1.3;font-size:15px;font-weight:650}
+.transport .toggle{min-width:56px;text-align:left;padding:10px 0}
+.transport input{min-width:0;width:100%;cursor:pointer;height:4px;accent-color:var(--foil)}
+.transport output{font:14px/1.3 Consolas,monospace;white-space:nowrap}
+.mix6 p{color:#c6c5c0;font-size:14px;text-align:center;margin:12px 0 0}
+.notes .toc ol li a{transition:color .2s}
+.notes .toc a.read6{color:var(--hue);font-weight:750}
+.notes section{scroll-margin-top:50px}
+.notes section:target h3{color:var(--hue)}
+.bottom6{height:2px;background:var(--foil);width:100%;position:fixed;bottom:0;left:0;z-index:7;transform-origin:left;transform:scaleX(0);pointer-events:none}
+@media(min-width:921px) and (max-width:1160px){
+ .salon .cover .bar{right:48%}.bar .action{font-size:14px;gap:13px}.bar .go{font-size:13px}
+ .salon .hero h1{font-size:7.9vw}
+}
+@media(max-width:920px){
+ .salon .bar .go{display:none}.bar .action{gap:12px;font-size:15px}
+ .cover .bar{gap:21px}.hero .deck{max-width:40vw}
+ .salon .cover .hero{width:49%}.salon .hero h1{font-size:8.15vw}
+ .studio6 .cover .hero h1{font-size:min(9.5vw,115px)}
+ .cinema6 .cover .hero h1{font-size:11vw}.aux6 small{font-size:11px}
+}
+@media(max-width:700px){
+ :root{--edge:clamp(20px,6vw,34px)}
+ header{padding:19px var(--edge)}header nav{font-size:13px;gap:16px}header .brand{font-size:15px;max-width:52%;gap:9px}
+ header .brand svg{width:22px;height:22px;min-width:22px}header .go{padding-bottom:0;border:none}
+ .cover,.salon .cover{min-height:clamp(659px,97svh,920px);align-items:flex-end;padding:42svh var(--edge) 118px}
+ .studio6 .cover .still,.cover .still,.salon .cover .still{width:100%;max-width:100%;left:0;right:0;top:0;height:70%;mask-image:none;box-shadow:none;border-radius:0;clip-path:none}
+ .cover:after,.studio6 .cover:after,.cinema6 .cover:after{background:linear-gradient(180deg,#05060a9c,transparent 21%,transparent 30%,#0a0b0f80 48%,#101112 70%)}
+ .studio6 .cover .hero,.cover .hero,.salon .cover .hero{width:100%}
+ .hero .deck,.studio6 .hero .deck,.salon .hero .deck{max-width:40ch;line-height:1.45;font-size:16px;margin-top:15px}
+ .cover .hero h1,.salon .cover .hero h1,.studio6 .cover .hero h1,.cinema6 .cover .hero h1{font-size:clamp(55px,14.5vw,94px);line-height:.94}
+ .cinema6 .signature,.studio6 .signature,.salon .signature{font-size:12px;margin-bottom:15px;line-height:1.25}
+ .cover .bar,.salon .cover .bar{left:var(--edge);right:var(--edge);bottom:32px;justify-content:space-between;gap:13px}
+ .bar .action,.salon .bar .action{gap:10px;min-height:44px;font-size:14px;max-width:none}
+ .bar .action:before{width:41px;height:41px;font-size:22px}
+ .bar .go{font-size:12px}.bar:has(.aux6) .go{display:none}
+ .bar button.aux6{position:static;gap:7px;font-size:13px}
+ .bar button.aux6 small{font-size:11px}
+ .bar .aux6 .orb6,.duet6{width:48px;height:42px}
+ .orb6 img{max-height:45px}.bar .aux6 small{display:none}
+ .salon .cover{padding-top:clamp(330px,50svh,520px);padding-bottom:104px}
+ .salon .cover .still{top:86px;left:var(--edge);width:calc(100% - 2 * var(--edge));height:clamp(218px,37svh,397px);object-position:var(--framing) 50%}
+ .arch6 .cover .still{border-radius:50% 50% 0 0/75% 75% 0 0}.arch6 .cover:before{display:none}
+ .salon .cover .hero{margin-top:20px}.salon .hero h1 span{display:inline}
+ .salon .cover .hero h1{font-size:clamp(43px,12vw,77px);line-height:1}
+ .salon .signature{margin-bottom:13px}
+ .salon .bar .go{display:flex}
+ .scope6 .model figcaption{flex-wrap:wrap}
+ .booth .mix6{padding-top:74px;width:90vw}
+ .scope6 .exit6{top:16px}
+ .mix6 .transport{gap:10px}
+}
+@media(max-width:369px){header .brand svg{display:none}header nav{gap:10px}.bar .action,.bar button.aux6{font-size:12px}.duet6,.bar .aux6 .orb6{display:none}.hero .deck,.salon .hero .deck{font-size:15px}.mix6 .transport{font-size:13px}.transport output{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.aux6:hover img,.bar .action:hover:before{transform:none}}
+@media print{.cover .hero h1,.salon .cover .hero h1,.studio6 .cover .hero h1,.cinema6 .cover .hero h1{font-size:36px}.cover .hero p,.cover .hero .signature{color:black}.scope6,.aux6,.bottom6,.inspect6{display:none!important}}
+
+.showgrid .compare-inline6{display:inline-flex;background:none;color:var(--type);font:650 14px Manrope,Arial,sans-serif;cursor:pointer;align-items:center;border:none;border-bottom:1px solid var(--accent);padding:6px 0;gap:10px;margin-right:23px}
+.compare-inline6:before{content:"";display:inline-block;height:15px;width:5px;border:solid currentColor;border-width:0 6px}
+.transport input{height:30px}
+.scope6 .exit6{background:none}
+.salon .bar .action:focus-visible{outline-color:currentColor}
+@media (max-width:700px){
+ .salon .cover{min-height:0;display:block;padding-top:calc(86px + clamp(218px,40svh,420px));padding-bottom:105px}
+ .salon .cover .still{height:clamp(218px,40svh,420px)}
+ .salon .cover .hero{margin-top:33px}
+ .salon .cover .bar{bottom:31px}
+ .salon .hero .deck{font-size:16px}
+ .mix6 .transport{margin-top:9px}
+ .showgrid .compare-inline6{margin:12px 14px 0 0;font-size:13px}
+ .scope6 .mix6 h2{font-size:clamp(27px,7vw,37px);margin-top:0}
+ .scope6 .reels{gap:6px}
+ .bar .aux6{min-height:44px}
+}
+@media(max-height:545px) and (orientation:landscape){
+ .scope6 .reels{margin-top:0}
+ .scope6 .mix6{padding-block:10px}
+ .scope6 .mix6 h2{font-size:24px;margin:0 0 9px}
+ .scope6 .mix6 p{display:none}
+ .scope6 .mix6 video{max-height:54svh}
+ .scope6 .mix6 .transport{margin-top:0}
+ .scope6 .model{width:70svh;margin:0}
+ .scope6 .model figcaption{font-size:12px;flex-wrap:wrap}
+}
 </style></head>
-<body class="screening strong">
-<header><a class="brand" href="https://github.com/yuzhang-zhong/mcd-fries-architect"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 2 33 10.5v15L18 34 3 25.5v-15zM3 10.5 18 19l15-8.5M18 19v15M11 6l15 8.8v8L11 14z"/></svg>FriesCraft</a>
+<body class="screening strong cinema6" style="--foil:#ffce44;--plate:#241e1c;--framing:77%">
+<header><a class="brand" href="https://github.com/yuzhang-zhong/mcd-fries-architect"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12c7 6 15 6 22 0l-3 16H8ZM7 13l-2-8 5-1 2 10m2 1 1-12h4l-1 12m2 0 4-9 4 2-3 6M12 21h8"/></svg>FriesCraft</a>
 <nav><a class="more" href="#project">3D view</a><a class="more" href="#example">Case study</a><a hreflang="zh-CN" href="https://yuzhang-zhong.github.io/mcd-fries-architect/zh/">中文</a><a class="go" href="https://github.com/yuzhang-zhong/mcd-fries-architect">GitHub</a></nav></header>
 <main><article>
 <div class="cover"><img class="still" src="assets/cover.webp" alt="" fetchpriority="high">
-<div class="hero"><h1><span>Five seconds</span> <span>to stand.</span></h1><p class="deck">A browser game about gravity, crosswinds and the unlikely architecture of French fries.</p></div>
-<div class="bar"><a class="action" href="#exhibit">Watch the build</a><a class="go" href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/i18n/README.en.md">Project guide</a></div>
+<div class="hero"><p class="signature">The five-second balance test</p><h1><span>Five seconds</span> <span>to stand.</span></h1><p class="deck">A browser game about gravity, crosswinds and the unlikely architecture of French fries.</p></div>
+<div class="bar"><a class="action" href="#exhibit">Watch the build</a><a class="go" href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/i18n/README.en.md">Project guide</a><button type="button" class="aux6" data-object6 aria-haspopup="dialog" aria-controls="object6"><span class="orb6"><img src="assets/model.webp" alt=""></span><span>View in 3D<small>Fry tower</small></span></button></div>
 </div>
 <div class="showroom film5" id="exhibit" style="--paper:#201011;--type:#fff0d8;--detail:#f0cdb6;--accent:#ffca41;--glow:#671c0c"><div class="showgrid"><div><h2>Can it stand for five seconds?</h2><p>See the original FriesCraft demo, then inspect the six keyframes. Look for the moment when the tower starts leaning away from its base.</p><div class="menu5" role="group" aria-label="Choose an example"><button type="button" aria-pressed="true">Watch the demo</button><button type="button" aria-pressed="false">Six keyframes</button><button type="button" aria-pressed="false">The poster</button></div><a class="ref5" href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-demo.mp4">View source</a><noscript><p><a href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-demo.mp4">Watch the demo</a> · <a href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-keyframes.jpg">Six keyframes</a> · <a href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-poster.jpg">The poster</a></p></noscript></div><figure class="visual"><div class="media5"><video playsinline controls preload="none" aria-label="Watch the demo" src="assets/exhibit/fry-builder-demo-2a02ddd4.mp4#t=0.08" poster="assets/exhibit/fry-builder-poster-0696e311.jpg"></video></div><figcaption aria-live="polite">The original 44.5-second presentation with Chinese captions.</figcaption></figure></div><template data-original="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-demo.mp4" data-desc="The original 44.5-second presentation with Chinese captions."><video playsinline controls preload="none" aria-label="Watch the demo" src="assets/exhibit/fry-builder-demo-2a02ddd4.mp4#t=0.08" poster="assets/exhibit/fry-builder-poster-0696e311.jpg"></video></template><template data-original="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-keyframes.jpg" data-desc="Scan the demo in six frames, from the first idea to the final tower."><a href="assets/exhibit/fry-builder-keyframes-9e884273.jpg" aria-label="Enlarge Six keyframes"><img src="assets/exhibit/fry-builder-keyframes-9e884273.jpg" alt="Six keyframes. Scan the demo in six frames, from the first idea to the final tower." width="1440" height="900" loading="lazy" decoding="async"></a></template><template data-original="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-poster.jpg" data-desc="The original vertical artwork for FriesCraft."><a href="assets/exhibit/fry-builder-poster-0696e311.jpg" aria-label="Enlarge The poster"><img src="assets/exhibit/fry-builder-poster-0696e311.jpg" alt="The poster. The original vertical artwork for FriesCraft." width="720" height="1280" loading="lazy" decoding="async"></a></template></div><dialog class="dim5" aria-label="Full-size preview"><div><a href="https://yuzhang-zhong.github.io/mcd-fries-architect/assets/exhibit/fry-builder-demo-2a02ddd4.mp4" target="_blank" rel="noopener">Open original ↗</a><button type="button" aria-label="Close preview">×</button></div><img alt=""></dialog>
 <div class="split intro" id="project"><div><h2>Can a tower of fries stay upright for five seconds?</h2><p>FriesCraft is a single-file 3D stacking game for WebGL browsers. Three.js draws the food and cannon-es simulates each piece. In Tower Challenge you must clear the target height and hold it for five seconds.</p><a class="notejump" href="#field-notes">A five-second balance test ↓</a></div>
-<figure class="model"><div class="stage" role="img" aria-label="Fry tower · 3D illustration"><img loading="lazy" src="assets/model.webp" width="900" height="800" alt="Fry tower"></div><figcaption>Fry tower <span> Drag or use arrow keys to rotate</span></figcaption></figure></div>
+<figure class="model"><div class="stage" role="img" aria-label="Fry tower · 3D illustration"><img loading="lazy" src="assets/model.webp" width="900" height="800" alt="Fry tower"></div><figcaption>Fry tower <span> Drag or use arrow keys to rotate</span></figcaption><button class="inspect6" type="button" aria-haspopup="dialog" aria-controls="object6">Enlarge the 3D view</button></figure></div>
 <div class="sheet"><div class="split"><dl><div><dt>Rookie</dt><dd>0.55 m</dd></div><div><dt>Veteran</dt><dd>0.80 m</dd></div><div><dt>Gale</dt><dd>1.05 m</dd></div></dl><div><section id="example"><h3>Try the same tower with two bases</h3><p>Start a local server with <code>python -m http.server 8080</code> and open localhost on port 8080. In Free Build, stand one fry upright. Try again with three fries leaning together. Watch where the center marker moves as you add the next piece.</p><a class="go" href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/index.html">Inspect the game physics and controls</a></section>
 <section id="method"><h3>Do I need an AI client to play?</h3><p>The browser handles the game. Harder challenges reduce friction and introduce gusts. To compare two attempts, hold the difficulty constant and change the base. Optional coaching and store queries require a separately configured MCP client.</p><a class="go" href="https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/MCP_INTEGRATION.md">See what the optional integration adds</a></section>
 <aside>The first load fetches the 3D libraries online. This independent contest entry has no official McDonald’s endorsement.</aside></div></div></div>
@@ -275,4 +453,99 @@ if(pick('#people5')){
  for(const a of box.querySelectorAll('.paper5 input'))a.addEventListener('input',refresh)
 }
 })()
+</script><div class="bottom6" aria-hidden="true"></div><dialog class="scope6" id="object6" aria-label="Fry tower in 3D"><button class="exit6" type="button" autofocus>Close <span aria-hidden="true">×</span></button></dialog><script>(()=>{
+ const one=s=>document.querySelector(s), object=one('#object6'), compare=one('#compare6'), figure=one('figure.model')
+ const pause=()=>one('#exhibit video')?.pause()
+ const marker=document.createComment('3D view')
+ let trigger
+ const expand=e=>{
+   trigger=e.currentTarget
+   pause()
+   figure.before(marker)
+   object.append(figure)
+   object.showModal()
+   requestAnimationFrame(()=>window.dispatchEvent(new Event('resize')))
+ }
+ for (const button of document.querySelectorAll('[data-object6],.inspect6')) button.addEventListener('click',expand)
+ object.addEventListener('close',()=>{
+   marker.replaceWith(figure)
+   trigger?.focus({preventScroll:true})
+   window.dispatchEvent(new Event('resize'))
+ })
+ for(const dialog of document.querySelectorAll('.scope6')){
+   dialog.querySelector('.exit6').onclick=()=>dialog.close()
+   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()})
+ }
+ const line=one('.bottom6')
+ const links=[...document.querySelectorAll('.toc a[href^="#"]')].map(a=>[a,document.getElementById(a.hash.slice(1))])
+ let active=null, pending=false
+ function tick(){
+   pending=false
+   line.style.transform='scaleX('+Math.max(0,Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)))+')'
+   let next=null
+   for(const [a,panel] of links) if(panel&&panel.getBoundingClientRect().top<innerHeight*.45)next=a
+   if(next!==active){
+     active?.classList.remove('read6')
+     active?.removeAttribute('aria-current')
+     next?.classList.add('read6')
+     next?.setAttribute('aria-current','location')
+     active=next
+   }
+ }
+ function later(){if(!pending){pending=true;requestAnimationFrame(tick)}}
+ window.addEventListener('scroll',later,{passive:true})
+ window.addEventListener('resize',later)
+ tick()
+ if(!compare)return
+ const [first,second]=compare.querySelectorAll('video')
+ const range=compare.querySelector('input'), label=compare.querySelector('output'), toggle=compare.querySelector('.toggle')
+ const hint=compare.querySelector('.hint6')
+ let frame,playing=false,session=0
+ function paint(time){
+   range.value=time
+   label.textContent=time.toFixed(2)+' / '+Number(range.max).toFixed(0)+' s'
+ }
+ function stop(){
+   playing=false
+   session++
+   cancelAnimationFrame(frame)
+   first.pause();second.pause()
+   toggle.textContent='Play'
+ }
+ function align(time){
+   first.currentTime=time;second.currentTime=time
+   paint(time)
+ }
+ function follow(){
+   if(!playing)return
+   const t=first.currentTime
+   if(first.ended||second.ended||t>=Number(range.max)){stop();paint(Number(range.max));return}
+   if(!second.seeking&&Math.abs(second.currentTime-t)>.075)second.currentTime=t
+   paint(t)
+   frame=requestAnimationFrame(follow)
+ }
+ function play(){
+   if(+range.value>=+range.max-.04)align(0)
+   const id=++session
+   playing=true
+   toggle.textContent='Pause'
+   Promise.all([first.play(),second.play()]).then(()=>{if(id===session)follow()}).catch(()=>{
+     if(id===session){stop();hint.textContent='Playback paused. Press Play to try again or open each take in the film gallery.'}
+   })
+ }
+ for(const v of [first,second]){
+   v.addEventListener('loadedmetadata',()=>{if(Number.isFinite(v.duration))range.max=Math.min(+range.max,v.duration)})
+ }
+ for(const choice of document.querySelectorAll('[data-compare6]'))choice.onclick=()=>{
+   pause()
+   compare.showModal()
+   if(!first.hasAttribute('src'))for(const v of [first,second]){v.muted=true;v.src=v.dataset.src}
+   play()
+ }
+ range.oninput=()=>{stop();align(+range.value)}
+ toggle.onclick=()=>{if(playing){stop();align(first.currentTime)}else play()}
+ compare.addEventListener('close',stop)
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+})()
+
 </script></body></html>
