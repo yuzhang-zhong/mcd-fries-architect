@@ -23,7 +23,7 @@
 > [!NOTE]
 > This is an independent entry for the McDonald's Programmers' Day creative contest, **not an official McDonald's product, endorsement, or award claim**. You do not need MCP to play; the first load needs internet access for the 3D libraries.
 
-[Can a tower of fries stay upright for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+[Watch a tower test](https://yuzhang-zhong.github.io/mcd-fries-architect/#exhibit) · [Start a free build](https://yuzhang-zhong.github.io/mcd-fries-architect/#start)
 
 [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold) The timer needs five seconds of stability above the target. Watch the uppermost fry after it crosses the line. If it swings back down, widen the base before spending another piece on height.
 
