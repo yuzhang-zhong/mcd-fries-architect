@@ -142,6 +142,8 @@ mcd-fries-architect/
 - **Q: How does the stacking simulator prove whether a fry tower is truly stable under wind gusts?**
   **A:** In Tower Challenge, crossing the height line alone is not enough: cannon-es rigid-body collisions, lower friction on harder tiers, and random wind gust impulses test weak joints for a full 5 seconds, showing why wide bases hold steady while top-heavy towers topple.
 
+Because the entire zero-build WebGL food tower wind stacking game ships in a single HTML file, any local static server can launch both Sandbox mode and the five-second windy Tower Challenge immediately.
+
 Read the full [English README](i18n/README.en.md) and the [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/).
 
 ### 搭薯条 3D 刚体物理：浏览器建塔、沙盒叠高与平衡益智问答
