@@ -5,8 +5,8 @@
 
 ## Guides
 
-- [Can a tower of fries stay upright for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/en/)
-- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+- [Can a tower of fries stay upright for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/)
+- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/)
 - [GitHub README](https://github.com/yuzhang-zhong/mcd-fries-architect#readme)
 
 ## Sources
