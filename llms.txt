@@ -1,7 +1,16 @@
 # FriesCraft
 
-> FriesCraft is a single-file 3D stacking game for WebGL browsers. Three.js draws the food and cannon-es simulates each piece. In Tower Challenge you must clear the target height and hold it for five seconds.
+> Play FriesCraft, a free 3D browser game about stacking French fries. Build freely in Sandbox or balance a tower above the height marker for five seconds.
 > 薯条建筑师是单文件 3D 网页搭建游戏。Three.js 绘制食物，cannon-es 模拟碰撞和重力。高塔挑战要求用薯条堆到目标线，再连续站稳五秒。
+
+## Getting started
+
+- [Start a free build in your browser](https://yuzhang-zhong.github.io/mcd-fries-architect/#start)
+- [Controls and game modes](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/i18n/README.en.md#controls)
+
+From the project folder, start a local web server with Python 3. Open http://127.0.0.1:8080 in a WebGL browser. The first load needs internet access for the 3D libraries.
+
+Choose Sandbox to try different bases. Switch to Tower Challenge when you want the height target and five-second stability test.
 
 ## Guides
 
