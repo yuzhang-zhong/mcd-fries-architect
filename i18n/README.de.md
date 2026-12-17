@@ -4,7 +4,7 @@
 
 **Ein 3D-Bauspiel mit Pommes, Nuggets und Schwerkraft.**
 
-[简体中文](../README.md) · [English](README.en.md) · [Demo](../assets/fry-builder-demo.mp4) · [Lokal spielen](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [Demo](../assets/fry-builder-demo.mp4) · [Lokal spielen](#local)
 
 </div>
 
@@ -14,9 +14,10 @@ Dies ist die deutschsprachige Start-README für FriesCraft.
 
 FriesCraft ist ein 3D-Bauspiel, inspiriert vom viralen „Pommes-Drache“-Trend, mit echter Physik (cannon-es): Pommes werden zu Armen, Beinen und Schwanz, Nuggets zum Körper – für kreative Figuren und Turm-Challenges.
 
-Die vollständige und standardmäßige Dokumentation ist derzeit auf Chinesisch:
+Die vollständige Dokumentation gibt es auf Englisch (Standard) und Chinesisch:
 
-- 中文（Standard）: [`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## Lokal spielen
@@ -36,4 +37,4 @@ Dokumentationseinstieg, keine zusätzliche Übersetzung der Spieloberfläche.
 
 ## Weitere Sprachen
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)

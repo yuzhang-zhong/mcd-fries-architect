@@ -4,7 +4,7 @@
 
 **Construa com batatas e nuggets e veja se a torre fica de pé.**
 
-[简体中文](../README.md) · [English](README.en.md) · [Demo](../assets/fry-builder-demo.mp4) · [Jogar localmente](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [Demo](../assets/fry-builder-demo.mp4) · [Jogar localmente](#local)
 
 </div>
 
@@ -14,9 +14,10 @@ Este é o README de entrada em português do FriesCraft.
 
 FriesCraft é um jogo 3D inspirado na tendência viral do “dragão de batatas”, com física real (cannon-es): as batatas viram patas e cauda, e os nuggets viram corpo para montar formas criativas e torres.
 
-No momento, a documentação completa e padrão é mantida em chinês:
+A documentação completa está disponível em inglês (padrão) e em chinês:
 
-- 中文（padrão）：[`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## Jogar localmente
@@ -36,4 +37,4 @@ não uma tradução adicional do jogo.
 
 ## Outros idiomas
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português** · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português** · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)

@@ -4,7 +4,7 @@
 
 **Construisez avec des frites et des nuggets, puis testez l'équilibre.**
 
-[简体中文](../README.md) · [English](README.en.md) · [Démo](../assets/fry-builder-demo.mp4) · [Jouer en local](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [Démo](../assets/fry-builder-demo.mp4) · [Jouer en local](#local)
 
 </div>
 
@@ -14,9 +14,10 @@ Ceci est la page README d'accueil en français pour FriesCraft.
 
 FriesCraft est un jeu 3D inspiré de la tendance virale « dragon de frites », avec une vraie physique (cannon-es) : les frites servent de pattes et de queue, les nuggets de corps, pour créer des formes et relever des défis de tour.
 
-Pour le moment, la documentation complète et par défaut est maintenue en chinois :
+La documentation complète est disponible en anglais (par défaut) et en chinois :
 
-- 中文（par défaut）: [`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## Jouer en local
@@ -36,4 +37,4 @@ cette page est un point d'entrée documentaire, pas une traduction du jeu.
 
 ## Autres langues
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Français** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Français** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)

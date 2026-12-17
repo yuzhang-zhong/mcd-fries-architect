@@ -31,7 +31,7 @@ cd mcd-fries-architect && python -m http.server 8080
 - [Single-File 3D Game](index.html)
 - [AI Co-Play Coach Skill](skills/mcd-fries-architect/SKILL.md)
 - [MCP Integration Guide](MCP_INTEGRATION.md)
-- [README (简体中文)](README.md) · [README (English)](i18n/README.en.md)
+- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
 
 ## Can a tower of fries stay upright for five seconds?
 

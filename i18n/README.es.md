@@ -4,7 +4,7 @@
 
 **Construye con papas y nuggets, y pon tu torre a prueba.**
 
-[简体中文](../README.md) · [English](README.en.md) · [Demo](../assets/fry-builder-demo.mp4) · [Jugar en local](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [Demo](../assets/fry-builder-demo.mp4) · [Jugar en local](#local)
 
 </div>
 
@@ -14,9 +14,10 @@ Este es el README de entrada en español de FriesCraft.
 
 FriesCraft es un juego 3D inspirado en la tendencia viral del “dragón de papas”, con física real (cannon-es): las papas forman patas y cola, y los nuggets forman el cuerpo para crear figuras y torres.
 
-Por ahora, la documentación completa y predeterminada se mantiene en chino:
+La documentación completa está disponible en inglés (predeterminado) y en chino:
 
-- 中文（predeterminado）：[`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## Jugar en local
@@ -36,4 +37,4 @@ a la documentación, no una traducción adicional del juego.
 
 ## Otros idiomas
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Español** · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Español** · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)

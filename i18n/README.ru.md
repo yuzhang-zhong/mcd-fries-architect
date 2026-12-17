@@ -4,7 +4,7 @@
 
 **Стройте из картофеля фри и наггетсов и проверяйте равновесие.**
 
-[简体中文](../README.md) · [English](README.en.md) · [Демо](../assets/fry-builder-demo.mp4) · [Запустить локально](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [Демо](../assets/fry-builder-demo.mp4) · [Запустить локально](#local)
 
 </div>
 
@@ -14,9 +14,10 @@
 
 FriesCraft — это 3D-игра по мотивам вирусного тренда «картофельный дракон» с реальной физикой (cannon-es): картошка фри используется как лапы и хвост, наггетсы — как тело для сборки фигур и башенных испытаний.
 
-Сейчас полный и основной вариант документации поддерживается на китайском языке:
+Полная документация доступна на английском (по умолчанию) и китайском языках:
 
-- 中文（по умолчанию）：[`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## Запустить локально
@@ -36,4 +37,4 @@ python -m http.server 8080
 
 ## Другие языки
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · **Русский** · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · **Русский** · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
