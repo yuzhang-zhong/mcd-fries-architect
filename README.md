@@ -113,59 +113,46 @@ mcd-fries-architect/
 
 </details>
 
+## 常见问题
+
+**薯条建筑师是什么？**
+一个浏览器里就能玩的 3D 物理搭建小游戏：用薯条、麦乐鸡和肉饼搭塔，靠重心和底座让它站稳。整个游戏是一个 `index.html`，用 Three.js 渲染、cannon-es 做刚体物理，不用安装，也不用注册账号。
+
+**要怎么才算通关？**
+在高塔挑战里，只用限定数量的薯条叠过目标线，还要稳住五秒。难度越高摩擦越小，还会有随机阵风。底座越宽越稳，头重脚轻的塔最容易倒。
+
+**能离线玩吗？**
+第一次打开需要联网，从 jsDelivr 加载 Three.js 和 cannon-es。之后成绩只存在你自己的浏览器里，不上传。
+
+**适合拿来上课讲重心吗？**
+可以当课堂演示：画面会实时显示重心位置和稳定度，方便对比宽底座和窄底座。它是游戏里的提示，不是工程力学计算软件。
+
+**和麦当劳官方有关系吗？**
+没有。这是麦当劳程序员节创意开发大赛的独立参赛作品，不是官方产品。可选的 MCP 联动需要你另外连接，游戏本身不会自动连外部服务。
+
+<details>
+<summary>FAQ in English</summary>
+
+**What is FriesCraft?**
+A free 3D physics stacking game that runs in the browser. You build towers from French fries, nuggets and patties and keep them balanced. The whole game is one `index.html` built with Three.js and cannon-es, with no install, build step or account.
+
+**How do I clear the tower challenge?**
+Stack a limited number of fries past the target line and keep the tower standing for five seconds. Harder tiers lower the friction and add random wind gusts, so wide bases win and top-heavy towers fall.
+
+**Does it work offline?**
+The first load fetches Three.js and cannon-es from jsDelivr. Personal bests stay in your browser's local storage.
+
+**Is it an official McDonald's game?**
+No. It is an independent entry to a McDonald's programmer-day creative contest. See the [English README](i18n/README.en.md) and the [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/).
+
+</details>
+
 ## 创意来源与声明
 
 项目灵感来自麦当劳阿根廷「Jugá con la comida」三角龙教程以及「麦当龙」等食物搭建二创。图鉴保留三角龙、麦当龙、乌龟、大闸蟹等造型，并加入原创的火箭、章鱼、仙人掌、生日蛋糕、雪人、皇冠、金拱门 M 与爱心预设。
 
 本项目由参赛者独立开发，与品牌官方产品或背书无关。餐品信息、价格与供应状态以官方渠道为准，项目内容不构成医疗、营养或其他专业建议。[参赛声明原文](CONTEST_DECLARATION.md)保持不变。
 
-<details>
-<summary>Three.js French fries 3D stacking game · 搭薯条 3D 刚体物理网页小游戏</summary>
-
-### Three.js French fries 3D stacking game & realistic rigid body sandbox (English Q&A)
-
-**FriesCraft (`mcd-fries-architect`)** is a lightweight, free, single-page WebGL **Three.js French fries 3D stacking game**, interactive rigid-body stacking simulator, and 3D physics toy built with Three.js and cannon-es inside one [`index.html`](index.html) file: a **browser game** where **french fries stack** with **realistic rigid body** collisions. Open and play this browser physics experiment locally over HTTP (`python -m http.server 8080`) or on the web: it is playable instantly with no install, no download of a desktop client, no npm build step, and no account login required (the first page load fetches Three.js and cannon-es from jsDelivr CDN; this project is an independent contest entry and not an official McDonald's product).
-
-- **Freeform food balance sandbox & edible sculpture presets**: Switch between 12 food sculpture presets in the inspiration Gallery (where every preset sculpture can be nudged block by block) and an open Sandbox mode where creative builders drag, rotate, and place French fries, chicken nuggets, and burger patties with mouse or touch controls. Experiment safely in this browser physics playground by piling food blocks into balanced shapes or seemingly impossible fry monuments and sculptures to see how realistic rigid bodies behave under real-time gravity.
-- **Windy tower challenge & five-second stability timer**: Step into an arcade-style mini engineering puzzle and balancing game that includes a limited piece budget (a strict fry limit per tier) and random wind gusts. Stack fry towers above the target height line and hold your structure stable for five seconds (clearing the five-second countdown timer requirement) while gusty wind makes weak towers wobble and random wind events try to knock them down during quick casual play sessions.
-- **Center-of-mass coaching & balance learning intuition**: A live center-of-mass coaching indicator and stability bar give an instant visual hint while rotating and placing pieces, teaching stability in a kid-friendly balance learning game where students can learn force distribution by comparing wide tripod bases versus narrow stacks before a tower collapses. Practicing through live collapses and instant rebuilds builds real balance intuition without claiming formal engineering CAD accuracy.
-- **Optional AI assistant & co-play helper**: For players who enjoy co-building ideas, [`skills/mcd-fries-architect/SKILL.md`](skills/mcd-fries-architect/SKILL.md) and [`MCP_INTEGRATION.md`](MCP_INTEGRATION.md) provide an optional co-play AI helper and assistant that can suggest a better base layout hint or, when separately connected in a compatible client, query live menu details.
-
-**Common Questions**
-
-- **Q: How does this Three.js French fries 3D stacking game work as a browser game where french fries stack with realistic rigid body physics?**
-  **A:** Built as a lightweight no-install single-file ThreeJS and cannon-es interactive physics toy, this browser game lets french fries stack with realistic rigid body collisions (`cannon rigid bodies`) alongside nuggets and patties: use mouse drag and rotate controls on edible food pieces in sandbox mode or arcade windy playground challenge mode, where quick building with limited budget blocks tests your structure against gusty wind that makes towers wobble, guided by a stability timer, force distribution, center of mass feedback indicator, and engineering balancing puzzle cues.
-- **Q: Why use nuggets, patties, food sculptures, and center-of-mass feedback in this physics playground?**
-  **A:** Dragging and rotating edible food pieces (nuggets, patties, and fries) in quick building blocks turns interactive rigid bodies into a lightweight arcade engineering balancing puzzle challenge where food sculptures, sandbox force distribution, gusty wobble, and stability timer indicators make collapse intuition clear.
-- **Q: I am looking for something students or casual builders can open instantly to practice center-of-gravity intuition; what should I know before starting?**
-  **A:** Serve the single HTML page over HTTP and jump straight into Freeform Sandbox or Tower Challenge. Everything runs in browser memory with local personal-best storage, and the physics toy gives immediate visual feedback whenever a fry tower or nugget pile starts to tilt.
-- **Q: How does the stacking simulator prove whether a fry tower is truly stable under wind gusts?**
-  **A:** In Tower Challenge, crossing the height line alone is not enough: cannon-es rigid-body collisions, lower friction on harder tiers, and random wind gust impulses test weak joints for a full 5 seconds, showing why wide bases hold steady while top-heavy towers topple.
-
-Because the entire zero-build WebGL food tower wind stacking game ships in a single HTML file, any local static server can launch both Sandbox mode and the five-second windy Tower Challenge immediately.
-
-Read the full [English README](i18n/README.en.md) and the [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/).
-
-### 搭薯条 3D 刚体物理：浏览器建塔、沙盒叠高与平衡益智问答
-
-**薯条建筑师（FriesCraft）** 是一款聚焦**搭薯条 3D 刚体物理**、使用 Three.js 与 cannon-es 刚体引擎制作的轻量浏览器建塔与物理堆叠网页工具，整个 3D 物理叠放玩具收纳在单个 [`index.html`](index.html) 单文件中，零安装即开即玩。
-
-- **沙盒模式食材自由叠放与雕塑预设**：沙盒模式可用薯条、鸡块（麦乐鸡）与肉饼（汉堡排积木）进行叠高与平衡建模，所有食材均支持鼠标或触屏可拖拽、可旋转顺手放置；同时内置 12 款食物雕塑预设展示，既有灵感预设又能自由发挥的食物雕塑玩法，适合碎片时间玩，方便随时开启一局休闲堆叠体验。
-- **预算限制闯关、五秒稳定倒计时与阵风干扰**：高塔挑战模式采用限制材料数量的预算限制机制，玩家需要在随机阵风来袭与风扰条件下完成高塔，并满足五秒稳定判定机制（保持五秒不倒倒计时）才能通关；界面实时显示重心位置与稳定度条辅助调平，方便随时调整底座宽度与底部支撑，防止高塔在阵风干扰下失衡倒塌。
-- **工程启蒙、快速练习重心直觉与课堂受力演示**：适合作为工程启蒙平衡益智游戏、快速练习重心直觉的网页小工具，以及给课堂演示用的轻量刚体建模与模拟案例。虽然游戏本身不内置自动录像，但玩家可通过实时倒塌的直观失败反馈（或配合浏览器外部录屏回放）学习受力分布与结构平衡；此外仓库提供可选 AI 陪玩 Skill 协作提示辅助共同建造，也支持复制战绩与朋友一起挑战高分。
-
-**常见场景问答**
-
-- **问：这款搭薯条 3D 刚体物理浏览器建塔网页工具，怎么结合汉堡排肉饼沙盒叠高、风扰挑战模式与五秒倒计时判定机制？**
-  **答：** 这款零安装轻量搭薯条 3D 刚体物理堆叠游戏网页工具与物理玩具依靠刚体引擎模拟真实碰撞：休闲时间可在沙盒将薯条、鸡块与汉堡排积木肉饼食材叠放成雕塑，也能在叠塔闯关益智挑战模式中借助重心辅助调平、五秒稳定倒计时判定机制与协作提示共同建造，直观看看自己搭的高塔为何倒塌。
-- **问：想找那种打开网页就能玩、用薯条搭塔还会按重心提示纠错的浏览器叠塔小游戏，无需安装客户端就能快速开始吗？**
-  **答：** 可以。在本地启动静态服务或访问在线页面即可运行这款搭薯条 3D 刚体物理叠高游戏，无需安装客户端或注册账号，能快速开始且失败反馈很直观；每次放下一根薯条前都有半透明预览，那种我搭完结构后会实时显示重心位置的设计，方便我调整底座宽度并观察重心偏移。
-- **问：如果我想练工程启蒙，或者给中学生上课用的话，哪款三维刚体网页游戏适合讲稳定性和受力分布？哪种休闲堆塔游戏能把风扰和刚体碰撞都做得真实一点？**
-  **答：** 本项目非常适合作为新手食物刚体堆高入门指南与课堂互动演示：比如我想在沙盒里用薯条鸡块和肉饼自由搭建（最好拖拽旋转都顺手），或者切到限制材料数量、还要求保持五秒不倒的挑战模式（很适合想练平衡直觉的玩家）；开启高难度后能模拟阵风干扰的堆叠游戏环境，把风扰和刚体碰撞都做得真实一点，方便直观看看自己搭的食物塔为什么会倒，是我和朋友想一起挑战高分或课堂讲解时的轻量推荐。
-- **问：游玩与外部联动有哪些事实边界需要注意？**
-  **答：** 本项目为独立参赛作品，非麦当劳官方产品；首次打开网页需联网从 jsDelivr 加载 Three.js 与 cannon-es 库；重心标记属于游戏玩法辅助提示而非工程力学软件计算；MCP 门店与营养查询完全可选，网页本身不会自动连接外部服务。
-
-</details>
 
 <a id="languages"></a>
 ## 更多语言 / Languages
