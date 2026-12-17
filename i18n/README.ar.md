@@ -4,7 +4,7 @@
 
 **ابنِ بالبطاطس والناجتس، ثم اختبر توازن البرج.**
 
-[简体中文](../README.md) · [English](README.en.md) · [العرض](../assets/fry-builder-demo.mp4) · [التشغيل محليًا](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [العرض](../assets/fry-builder-demo.mp4) · [التشغيل محليًا](#local)
 
 </div>
 
@@ -14,9 +14,10 @@
 
 FriesCraft هي لعبة بناء ثلاثية الأبعاد مستوحاة من ترند "تنين البطاطس" مع فيزياء حقيقية (cannon-es): البطاطس تمثل الأطراف والذيل، والناجتس تمثل الجسم لبناء أشكال إبداعية وتحديات الأبراج.
 
-حاليًا، الوثيقة الكاملة والافتراضية متوفرة باللغة الصينية:
+الوثائق الكاملة متاحة باللغة الإنجليزية (الافتراضية) والصينية:
 
-- 中文（الافتراضي）：[`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## التشغيل محليًا
@@ -35,4 +36,4 @@ python -m http.server 8080
 
 ## لغات أخرى
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **العربية** · [हिन्दी](README.hi.md)
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **العربية** · [हिन्दी](README.hi.md)

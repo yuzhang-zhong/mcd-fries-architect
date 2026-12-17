@@ -4,7 +4,7 @@
 
 **फ्राइज़ और नगेट्स से बनाइए, फिर टॉवर का संतुलन परखिए।**
 
-[简体中文](../README.md) · [English](README.en.md) · [डेमो](../assets/fry-builder-demo.mp4) · [स्थानीय रूप से चलाएँ](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [डेमो](../assets/fry-builder-demo.mp4) · [स्थानीय रूप से चलाएँ](#local)
 
 </div>
 
@@ -14,9 +14,10 @@
 
 FriesCraft 2026 में वायरल हुए “फ्राइ ड्रैगन” ट्रेंड से प्रेरित 3D बिल्डिंग गेम है, जिसमें real physics (cannon-es) है: फ्राइज़ से हाथ-पैर/पूंछ और नगेट्स से शरीर बनाकर अलग-अलग आकृतियाँ और टॉवर चैलेंज बनाए जाते हैं।
 
-फिलहाल, पूरा और डिफ़ॉल्ट दस्तावेज़ चीनी भाषा में रखा गया है:
+पूरा दस्तावेज़ अंग्रेज़ी (डिफ़ॉल्ट) और चीनी में उपलब्ध है:
 
-- 中文（डिफ़ॉल्ट）：[`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## स्थानीय रूप से चलाएँ
@@ -36,4 +37,4 @@ WebGL समर्थित आधुनिक ब्राउज़र मे�
 
 ## अन्य भाषाएँ
 
-[English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · **हिन्दी**
+[English](../README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · **हिन्दी**

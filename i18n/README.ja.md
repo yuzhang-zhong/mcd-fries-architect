@@ -4,7 +4,7 @@
 
 **ポテトとナゲットを積んで、重力と遊ぼう。**
 
-[简体中文](../README.md) · [English](README.en.md) · [デモ](../assets/fry-builder-demo.mp4) · [ローカルで遊ぶ](#local)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [デモ](../assets/fry-builder-demo.mp4) · [ローカルで遊ぶ](#local)
 
 </div>
 
@@ -14,9 +14,10 @@
 
 FriesCraft は、2026年に話題になった「ポテトドラゴン」遊びをもとにした 3D 組み立てゲームです。cannon-es の実物理で、ポテトを手足やしっぽ、ナゲットを胴体にして作品や高塔チャレンジを作れます。
 
-現在、完全版かつデフォルトのドキュメントは中国語で提供されています：
+完全版のドキュメントは英語（デフォルト）と中国語で提供されています：
 
-- 中文（デフォルト）：[`README.md`](../README.md)
+- English: [`README.md`](../README.md)
+- 中文: [`README.zh-CN.md`](../README.zh-CN.md)
 
 <a id="local"></a>
 ## ローカルで遊ぶ
@@ -36,4 +37,4 @@ CDN から読み込むため、インターネット接続が必要です。ゲ�
 
 ## 他の言語
 
-[English](README.en.md) · **日本語** · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
+[English](../README.md) · **日本語** · [한국어](README.ko.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md)
