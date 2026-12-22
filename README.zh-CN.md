@@ -14,8 +14,11 @@
   <a href="MCP_INTEGRATION.md">可选 MCP 联动</a>
 </p>
 
-<p align="center"><a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-demo.webp" width="100%" alt="FriesCraft 演示片段：两块麦乐鸡加几根薯条变成三角龙、薯条动物园、抽搭法的扭蛋机，以及 3D 搭建台里正在成形的动物"></a></p>
-<p align="center"><sub>演示视频片段。前三段是创意食物画面，最后一段是游戏里的 3D 搭建台。点击播放 MP4。</sub></p>
+<p align="center">
+  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-keyframes.jpg" width="512" alt="FriesCraft 现有展示视频的六帧图集，包含创意食物视觉与游戏画面"></a>
+</p>
+
+<p align="center"><sub>展示视频六帧图集，包含创意食物视觉与实机画面，点击播放 MP4 演示。</sub></p>
 
 > [!NOTE]
 > 本项目为麦当劳程序员节创意开发大赛独立参赛作品，**并非麦当劳官方产品，参赛也不代表获奖或官方背书**。游戏本身无需连接 MCP 即可游玩；首次加载 3D 依赖库需要联网。
