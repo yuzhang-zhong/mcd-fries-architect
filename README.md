@@ -14,11 +14,8 @@
   <a href="MCP_INTEGRATION.md">Optional MCP</a>
 </p>
 
-<p align="center">
-  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-keyframes.jpg" width="512" alt="Six keyframes from the FriesCraft demo video, showing food-sculpture visuals and gameplay"></a>
-</p>
-
-<p align="center"><sub>Six keyframes from the demo video, mixing creative food imagery with gameplay. Click the image to watch the MP4.</sub></p>
+<p align="center"><a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-demo.webp" width="100%" alt="Clips from the FriesCraft demo: two nuggets and a few fries turn into a triceratops, a fry zoo, a capsule machine that hands out build ideas, and an animal taking shape in the 3D builder"></a></p>
+<p align="center"><sub>Clips from the demo video. The first three are creative food imagery, the last is the 3D builder. Click for the MP4.</sub></p>
 
 > [!NOTE]
 > This is an independent entry for the McDonald's Programmers' Day creative contest, **not an official McDonald's product, endorsement, or award claim**. You do not need MCP to play; the first load needs internet access for the 3D libraries.
