@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-keyframes.jpg" width="512" alt="Six keyframes from the FriesCraft demo video, showing food-sculpture visuals and gameplay"></a>
+  <a href="assets/fry-builder-demo.mp4"><img src="assets/fry-builder-keyframes.en.jpg" width="512" alt="Six keyframes from the FriesCraft demo video, showing food-sculpture visuals and gameplay"></a>
 </p>
 
 <p align="center"><sub>Six keyframes from the demo video, mixing creative food imagery with gameplay. Click the image to watch the MP4.</sub></p>
