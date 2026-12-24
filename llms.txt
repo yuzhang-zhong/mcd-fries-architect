@@ -1,52 +1,18 @@
-# 薯条建筑师 · FriesCraft (yuzhang-zhong/mcd-fries-architect)
+# FriesCraft (薯条建筑师)
 
-> FriesCraft (`index.html`) is a zero-build single-file Three.js + cannon-es 3D rigid-body physics French-fry stacking browser game: stack fries and nuggets in Sandbox (plus burger patties), browse 12 food-sculpture presets, test Tower Challenge center-of-mass balance under Gale Wind gusts across a 5-second stability hold, and pair with an optional AI co-play & McDonald's MCP skill.
-> 薯条建筑师是一款单文件Three.js麦当劳薯条3D刚体物理抗妖风搭高塔游戏（零安装零构建单个 `index.html`）：支持在自由搭建沙盒叠放薯条、麦乐鸡块与肉饼，微调 12 款食物雕塑预设，并在高塔挑战中靠三脚架底座与重心提示抗随机妖风稳住五秒通关，附可选 AI 陪玩与麦当劳 MCP 联动 Skill。
+> A free 3D physics stacking game that runs in the browser: build with French fries and nuggets, or stack a fry tower to the target height and keep it standing for five seconds while wind pushes it. One HTML file built with Three.js and cannon-es. An independent contest entry, not an official McDonald's product.
+> 浏览器里直接玩的 3D 薯条搭塔小游戏：叠薯条和鸡块，达到目标高度后顶着阵风站稳五秒。
 
-## Key Facts & Verifiable Scope
-- **Local Zero-Build Launch**: Serve `index.html` over HTTP (`python -m http.server 8080`) and open it in any WebGL browser with mouse or touch controls. First load fetches Three.js and cannon-es from jsDelivr CDN, with no npm build, desktop install, or API key required.
-- **3 Game Modes & Real Rigid-Body Physics**: (1) **Gallery** (`12 food-sculpture presets` including Triceratops, McDragon, Golden Arches, Rocket, Turtle, and Crab, editable piece by piece), (2) **Freeform Sandbox** (stack fries and nuggets in Sandbox alongside burger patties under `cannon-es` `-18 m/s²` gravity with ghost previews and a live center-of-mass dot), and (3) **Tower Challenge** (Tower Challenge center-of-mass balance under Gale Wind gusts across Rookie `0.55 m` / 20 fries, Veteran `0.80 m` / 16 fries, and Gale Wind `1.05 m` / 14 fries with friction `0.60 -> 0.50 -> 0.42` and a mandatory 5-second stability countdown).
-- **Optional AI Co-Play & McDonald's MCP Skill**: Includes an optional AI co-play & McDonald's MCP skill (`skills/mcd-fries-architect/SKILL.md`, `MCP_INTEGRATION.md`) for tripod base coaching, sculpture recipes, and separately enabled nutrition, campaign, and nearby-store lookups (opening the web game never auto-connects to MCP).
+Play online: https://yuzhang-zhong.github.io/mcd-fries-architect/play/ (the first load fetches the 3D libraries from jsDelivr).
 
-## Use cases & Bilingual Scenarios (中英常见场景与痛点)
-- **Instant Browser Physics Toy & Balancing Puzzle**: Players, creative builders, or teachers looking for a zero-build single-file Three.js + cannon-es 3D rigid-body physics French-fry stacking browser game to stack fries and nuggets in Sandbox, tweak 12 food-sculpture presets, or practice force distribution and center-of-gravity intuition in classroom demos.
-- **Wind-Gust Stability Challenge**: Arcade balancing puzzle testing Tower Challenge center-of-mass balance under Gale Wind gusts, showing why wide tripod ("tent") bases survive the 5-second stability hold while top-heavy single-fry stacks wobble and collapse.
-- **中文痛点与速查场景（单文件Three.js麦当劳薯条3D刚体物理抗妖风搭高塔游戏）**：打开网页就能玩、无需安装客户端或注册账号的浏览器建塔与 3D 刚体物理堆叠小游戏；自由沙盒支持鼠标或触屏拖拽旋转薯条、麦乐鸡块与汉堡排肉饼并实时显示重心投影点辅助调平底座宽度；内置三角龙、网红麦当龙等 12 款食物雕塑图鉴；高塔挑战限制薯条预算，在阵风与妖风干扰下达标并保持五秒稳定倒计时不倒才算过关，适合休闲闯关、好友比拼与中学物理课堂受力稳定性启蒙演示，支持可选 AI 陪玩教练 Skill 与麦当劳 MCP 营养门店查询。
+## Docs
 
-## Quick Start
-```bash
-git clone https://github.com/yuzhang-zhong/mcd-fries-architect.git
-cd mcd-fries-architect && python -m http.server 8080
-```
+- [README](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/README.md): game modes, controls, running it locally, FAQ
+- [The game](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/index.html): the whole game is this one file
+- [MCP integration](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/MCP_INTEGRATION.md): what the optional AI companion adds
+- [Companion skill](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/skills/mcd-fries-architect/SKILL.md)
 
-## Explicit Boundaries
-- Independent creative contest entry unaffiliated with McDonald's; loads `Three.js` and `cannon-es` via jsDelivr CDN on first page load in a WebGL browser; center-of-mass markers are gameplay cues rather than engineering CAD calculations.
+## Optional
 
-## Key Files
-- [Single-File 3D Game](index.html)
-- [AI Co-Play Coach Skill](skills/mcd-fries-architect/SKILL.md)
-- [MCP Integration Guide](MCP_INTEGRATION.md)
-- [README (English)](README.md) · [README (简体中文)](README.zh-CN.md)
-
-## Can a tower of fries stay upright for five seconds?
-
-Start a local server with python -m http.server 8080 and open localhost on port 8080. In Free Build, stand one fry upright. Try again with three fries leaning together. Watch where the center marker moves as you add the next piece.
-
-The first load fetches the 3D libraries online. This independent contest entry has no official McDonald’s endorsement.
-
-- [Inspect the game physics and controls](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/index.html)
-- [See what the optional integration adds](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/MCP_INTEGRATION.md)
-- [English guide](https://yuzhang-zhong.github.io/mcd-fries-architect/)
-- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/)
-
-## Full Technical Dossier & Related Projects
-- [Full Machine-Readable Context (`llms-full.txt`)](llms-full.txt)
-- Author Portfolio: https://github.com/yuzhang-zhong
-
-## A five-second balance test
-
-- [What makes the first tower fall?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity)
-- [Can I build with nuggets too?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes)
-- [Which library handles a collision?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
-- [Will the single HTML file run offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
-- [Why did crossing the line fail to win?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)
+- [Project page](https://yuzhang-zhong.github.io/mcd-fries-architect/): watch a tower test
+- [中文说明](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/README.zh-CN.md)

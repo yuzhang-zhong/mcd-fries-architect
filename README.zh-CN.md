@@ -7,7 +7,8 @@
 <p align="center"><strong>一根薯条会倒。三根，也许能搭出第一座塔。</strong><br>用薯条和麦乐鸡在自由搭建里试试重心，再到高塔挑战里只用薯条往上叠，难度高了还会起风。浏览器打开就能玩的 3D 物理搭建小游戏。</p>
 
 <p align="center">
-  <strong><a href="#开始搭建">本地开玩</a></strong> ·
+  <strong><a href="https://yuzhang-zhong.github.io/mcd-fries-architect/play/">在线开玩</a></strong> ·
+  <a href="#开始搭建">本地运行</a> ·
   <a href="assets/fry-builder-demo.mp4">看演示</a> ·
   <a href="#先玩哪一种">三种玩法</a> ·
   <a href="#操作速查">操作速查</a> ·
@@ -120,6 +121,9 @@ mcd-fries-architect/
 
 **要怎么才算通关？**
 在高塔挑战里，只用限定数量的薯条叠过目标线，还要稳住五秒。难度越高摩擦越小，还会有随机阵风。底座越宽越稳，头重脚轻的塔最容易倒。
+
+**不安装能直接玩吗？**
+能，[在浏览器里打开就能玩](https://yuzhang-zhong.github.io/mcd-fries-architect/play/)。想自己跑一份，看[开始搭建](#开始搭建)。
 
 **能离线玩吗？**
 第一次打开需要联网，从 jsDelivr 加载 Three.js 和 cannon-es。之后成绩只存在你自己的浏览器里，不上传。
