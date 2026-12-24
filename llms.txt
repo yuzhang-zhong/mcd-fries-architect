@@ -1,39 +1,18 @@
-# FriesCraft
+# FriesCraft (薯条建筑师)
 
-> Play FriesCraft, a free 3D browser game about stacking French fries. Build freely in Sandbox or balance a tower above the height marker for five seconds.
-> 薯条建筑师是单文件 3D 网页搭建游戏。Three.js 绘制食物，cannon-es 模拟碰撞和重力。高塔挑战要求用薯条堆到目标线，再连续站稳五秒。
+> A free 3D physics stacking game that runs in the browser: build with French fries and nuggets, or stack a fry tower to the target height and keep it standing for five seconds while wind pushes it. One HTML file built with Three.js and cannon-es. An independent contest entry, not an official McDonald's product.
+> 浏览器里直接玩的 3D 薯条搭塔小游戏：叠薯条和鸡块，达到目标高度后顶着阵风站稳五秒。
 
-## Getting started
+Play online: https://yuzhang-zhong.github.io/mcd-fries-architect/play/ (the first load fetches the 3D libraries from jsDelivr).
 
-- [Start a free build in your browser](https://yuzhang-zhong.github.io/mcd-fries-architect/#start)
-- [Controls and game modes](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/i18n/README.en.md#controls)
+## Docs
 
-From the project folder, start a local web server with Python 3. Open http://127.0.0.1:8080 in a WebGL browser. The first load needs internet access for the 3D libraries.
+- [README](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/README.md): game modes, controls, running it locally, FAQ
+- [The game](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/index.html): the whole game is this one file
+- [MCP integration](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/MCP_INTEGRATION.md): what the optional AI companion adds
+- [Companion skill](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/skills/mcd-fries-architect/SKILL.md)
 
-Choose Sandbox to try different bases. Switch to Tower Challenge when you want the height target and five-second stability test.
+## Optional
 
-## Guides
-
-- [Can a tower of fries stay upright for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/)
-- [用薯条搭的塔，怎样才能撑过最后五秒？](https://yuzhang-zhong.github.io/mcd-fries-architect/zh/)
-- [GitHub README](https://github.com/yuzhang-zhong/mcd-fries-architect#readme)
-
-## Sources
-
-- [Inspect the game physics and controls](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/index.html)
-- [See what the optional integration adds](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/eedf1315c55764ef7772d1e2c31973352662749f/MCP_INTEGRATION.md)
-
-The first load fetches the 3D libraries online. This independent contest entry has no official McDonald’s endorsement.
-
-## A five-second balance test
-
-- [How can a class compare sliding and tipping?](https://yuzhang-zhong.github.io/mcd-fries-architect/#gravity)
-- [Can we build upward instead of pulling blocks out?](https://yuzhang-zhong.github.io/mcd-fries-architect/#modes)
-- [What makes the fries behave like a stack of rigid bodies?](https://yuzhang-zhong.github.io/mcd-fries-architect/#engine)
-- [Can I run the wind demo from one HTML file offline?](https://yuzhang-zhong.github.io/mcd-fries-architect/#wind)
-- [Why did I reach the line without winning?](https://yuzhang-zhong.github.io/mcd-fries-architect/#hold)
-
-## Interactive example
-
-- [Can it stand for five seconds?](https://yuzhang-zhong.github.io/mcd-fries-architect/#exhibit) See the original FriesCraft demo, then inspect the six keyframes. Look for the moment when the tower starts leaning away from its base.
-- [Source for the example](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/24510654b18bd28a1014e0c5c4f19ccb4e5768c6/assets/fry-builder-demo.mp4)
+- [Project page](https://yuzhang-zhong.github.io/mcd-fries-architect/): watch a tower test
+- [中文说明](https://github.com/yuzhang-zhong/mcd-fries-architect/blob/main/README.zh-CN.md)
