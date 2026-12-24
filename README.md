@@ -7,7 +7,8 @@
 <p align="center"><strong>One fry falls over. Three might become your first tower.</strong><br>Test balance with fries and nuggets in Sandbox, then try stacking a tower out of fries alone while wind gusts try to knock it down. A 3D browser physics game in a single HTML file.</p>
 
 <p align="center">
-  <strong><a href="#run-locally">Play locally</a></strong> ·
+  <strong><a href="https://yuzhang-zhong.github.io/mcd-fries-architect/play/">Play in your browser</a></strong> ·
+  <a href="#run-locally">Run locally</a> ·
   <a href="assets/fry-builder-demo.mp4">Watch the demo</a> ·
   <a href="#pick-a-mode">Game modes</a> ·
   <a href="#controls">Controls</a> ·
@@ -116,8 +117,11 @@ A free 3D physics stacking game that runs in the browser. You build towers from 
 **How do I clear the tower challenge?**
 Stack a limited number of fries past the target line and keep the tower standing for five seconds. Harder tiers lower the friction and add random wind gusts, so wide bases win and top-heavy towers fall.
 
+**Can I play without installing anything?**
+Yes. [Play it in your browser](https://yuzhang-zhong.github.io/mcd-fries-architect/play/). To run your own copy, see [Run locally](#run-locally).
+
 **Does it work offline?**
-The first load fetches Three.js and cannon-es from jsDelivr. Personal bests stay in your browser's local storage.
+Not on the first load. It fetches Three.js and cannon-es from jsDelivr. Personal bests stay in your browser's local storage.
 
 **Is it an official McDonald's game?**
 No. It is an independent entry to a McDonald's programmer-day creative contest. See [Inspiration and disclaimer](#inspiration-and-disclaimer).
