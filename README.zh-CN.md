@@ -141,6 +141,8 @@ mcd-fries-architect/
 
 本项目由参赛者独立开发，与品牌官方产品或背书无关。餐品信息、价格与供应状态以官方渠道为准，项目内容不构成医疗、营养或其他专业建议。[参赛声明原文](CONTEST_DECLARATION.md)保持不变。
 
+用 AI 写的：游戏主体代码是用 Claude Code 写的。之后的英文 README、游戏内中英切换等改动用了 GitHub Copilot 编程助手和 Claude，每一处都能在[提交记录](https://github.com/yuzhang-zhong/mcd-fries-architect/commits/main)里看到。
+
 
 <a id="languages"></a>
 ## 更多语言 / Languages

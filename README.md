@@ -132,6 +132,8 @@ Inspired by McDonald's Argentina's "Jugá con la comida" triceratops tutorial an
 
 This project was developed independently for a contest and has no official brand affiliation or endorsement. Check official channels for live menu items, prices, and availability; nothing here is medical or nutritional advice. The original [contest declaration](CONTEST_DECLARATION.md) remains unchanged.
 
+Built with AI: most of the game code was written with Claude Code. Later updates, such as the English README and the in-game language switch, were made with GitHub Copilot's coding agent and Claude; the [commit history](https://github.com/yuzhang-zhong/mcd-fries-architect/commits/main) shows each one.
+
 <a id="languages"></a>
 ## More languages
 
